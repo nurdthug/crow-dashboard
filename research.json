@@ -1,26 +1,10 @@
 {
-  "generated_at": "2026-11-28 20:54 UTC",
+  "generated_at": "2026-11-28 21:24 UTC",
   "reviewed": 19,
   "agent_allowed": 0,
   "recommendations": [
     {
       "rank": 1,
-      "fit": 832.0,
-      "title": "AWS MSP AI Hackathon",
-      "url": "https://aws-agentic-msp.devpost.com/",
-      "value_usd": 64000.0,
-      "token": "USD",
-      "why": "verified sponsor",
-      "next_step": "Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.",
-      "effort": "high",
-      "days_left": 13.0,
-      "competition": 599,
-      "deadline": null,
-      "source": "devpost",
-      "agent_access": "HUMAN_ONLY"
-    },
-    {
-      "rank": 2,
       "fit": 312.5,
       "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
       "url": "https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
@@ -36,7 +20,7 @@
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "fit": 182.7,
       "title": "The Raenest Global Bounty - Writing, Video & Animation Bounty",
       "url": "https://earn.superteam.fun/listings/the-raenest-global-bounty-writing-video-and-animation",
@@ -52,7 +36,7 @@
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "fit": 78.95,
       "title": "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards",
       "url": "https://earn.superteam.fun/listings/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
@@ -68,7 +52,7 @@
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "fit": 56.0,
       "title": "Write an Article on Fundraising Opportunities for Early & Mid-Stage Projects",
       "url": "https://earn.superteam.fun/listings/write-an-article-on-fundraising-opportunities-for-early-and-mid-stage-projects",
@@ -84,7 +68,7 @@
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "fit": 33.34,
       "title": "Publish CapsGame Review for Solana Audience (Video or X Thread)",
       "url": "https://earn.superteam.fun/listings/publish-capsgame-review-for-solana-audience-video-or-x-thread",
@@ -100,7 +84,7 @@
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "fit": 20.43,
       "title": "SSR.FUN Beta Launch Challenge",
       "url": "https://earn.superteam.fun/listings/ssrfun-beta-launch-challenge",
@@ -116,8 +100,8 @@
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 8,
-      "fit": 8.98,
+      "rank": 7,
+      "fit": 8.94,
       "title": "Create & Earn: Explore TokenPocket\u2019s Transfer Features",
       "url": "https://earn.superteam.fun/listings/create-and-earn-explore-tokenpockets-transfer-features",
       "value_usd": 500.0,
@@ -126,13 +110,13 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 8.2,
-      "competition": 209,
+      "competition": 210,
       "deadline": "2026-12-07T02:30:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "fit": 2.35,
       "title": "Create Content About KriptoK \u00b7 200 USDC Creator Challenge",
       "url": "https://earn.superteam.fun/listings/kriptok-creator-challenge-01",
@@ -148,7 +132,7 @@
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "fit": 1.55,
       "title": "Provide Feedback on our new Support Assistant Nosa",
       "url": "https://earn.superteam.fun/listings/provide-feedback-on-our-new-support-assistant-nosa",
@@ -160,6 +144,22 @@
       "days_left": 1.1,
       "competition": 309,
       "deadline": "2026-11-29T23:59:59.000Z",
+      "source": "superteam-earn",
+      "agent_access": "HUMAN_ONLY"
+    },
+    {
+      "rank": 10,
+      "fit": 1.02,
+      "title": "Create an Engaging X Thread Introducing Anna AI Messenger",
+      "url": "https://earn.superteam.fun/listings/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
+      "value_usd": 250.0,
+      "token": "USDC",
+      "why": "urgent",
+      "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
+      "effort": "medium",
+      "days_left": 2.1,
+      "competition": 742,
+      "deadline": "2026-11-30T22:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     }
@@ -174,25 +174,25 @@
     {
       "title": "Kiroween 2026",
       "url": "https://kiroween.devpost.com/",
-      "competition": 20100,
+      "competition": 20102,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 2832,
+      "competition": 2833,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 1488,
+      "competition": 1490,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Reddit\u2019s Game of the Day Hackathon",
       "url": "https://redditgameofday2026.devpost.com/",
-      "competition": 3241,
+      "competition": 3243,
       "reason": "huge pool, but high visible competition"
     }
   ]

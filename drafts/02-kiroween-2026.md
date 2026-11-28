@@ -1,9 +1,9 @@
-# Draft pack — AWS MSP AI Hackathon
+# Draft pack — Kiroween 2026
 
-- Listing: https://aws-agentic-msp.devpost.com/
-- Value: $64,000 USD
-- Deadline: 13 days left (as of 2026-11-28 20:54 UTC)
-- Fit score: 832 — verified sponsor
+- Listing: https://kiroween.devpost.com/
+- Value: $100,000 USD
+- Deadline: 6 days left (as of 2026-11-28 21:24 UTC)
+- Fit score: 350 — verified sponsor
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist
