@@ -10,7 +10,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 22.0,
-    "competition": 6504,
+    "competition": 6508,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Machine Learning/AI",
@@ -31,7 +31,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 4.0,
-    "competition": 21955,
+    "competition": 21975,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Beginner Friendly",
@@ -52,7 +52,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 15.0,
-    "competition": 3010,
+    "competition": 3011,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "IoT",
@@ -73,7 +73,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 8.0,
-    "competition": 3547,
+    "competition": 3548,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Beginner Friendly",
@@ -93,7 +93,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 7.0,
-    "competition": 2818,
+    "competition": 2821,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Design",
@@ -114,7 +114,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 30.0,
-    "competition": 1662,
+    "competition": 1665,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Databases",
@@ -134,7 +134,7 @@
     "value_usd": 5000.0,
     "token": "USDC",
     "deadline": "2027-01-11T21:59:59.000Z",
-    "days_left": 41.756830827499996,
+    "days_left": 41.73934226186342,
     "competition": 89,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
@@ -151,7 +151,7 @@
     "value_usd": 13000.0,
     "token": "USDC",
     "deadline": "2026-12-13T22:59:59.000Z",
-    "days_left": 12.798497494166666,
+    "days_left": 12.781008928530094,
     "competition": 358,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
@@ -169,7 +169,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 30.0,
-    "competition": 2750,
+    "competition": 2752,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Machine Learning/AI",
@@ -210,32 +210,11 @@
     "value_usd": 500.0,
     "token": "USDC",
     "deadline": "2026-12-24T22:59:59.000Z",
-    "days_left": 23.798497494166668,
+    "days_left": 23.781008928530092,
     "competition": 31,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
     "score": 76.92,
-    "is_new": false
-  },
-  {
-    "source": "devpost",
-    "type": "hackathon",
-    "title": "Learn AR with SPECS",
-    "url": "https://learn-specs.devpost.com/",
-    "sponsor": "Devpost",
-    "sponsor_verified": true,
-    "value_usd": 2500.0,
-    "token": "USD",
-    "deadline": null,
-    "days_left": 7.0,
-    "competition": 743,
-    "agent_access": "HUMAN_ONLY",
-    "themes": [
-      "AR/VR",
-      "Design",
-      "Machine Learning/AI"
-    ],
-    "score": 50.0,
     "is_new": false
   },
   {
@@ -248,12 +227,12 @@
     "value_usd": 80.0,
     "token": "USDC",
     "deadline": "2026-12-04T21:59:59.000Z",
-    "days_left": 3.7568308275,
-    "competition": 3,
+    "days_left": 3.739342261863426,
+    "competition": 4,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
-    "score": 43.64,
-    "is_new": true
+    "score": 40.0,
+    "is_new": false
   },
   {
     "source": "superteam-earn",
@@ -265,7 +244,7 @@
     "value_usd": 500.0,
     "token": "USDC",
     "deadline": "2026-12-07T16:59:59.999Z",
-    "days_left": 6.548509056666666,
+    "days_left": 6.531020491030093,
     "competition": 133,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
@@ -282,11 +261,11 @@
     "value_usd": 500.0,
     "token": "USDC",
     "deadline": "2026-12-07T02:30:59.000Z",
-    "days_left": 5.945025271944445,
-    "competition": 294,
+    "days_left": 5.927536706307871,
+    "competition": 295,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
-    "score": 9.93,
+    "score": 9.9,
     "is_new": false
   },
   {
@@ -299,8 +278,8 @@
     "value_usd": 250.0,
     "token": "USDC",
     "deadline": "2026-12-14T22:59:59.999Z",
-    "days_left": 13.798509056666667,
-    "competition": 817,
+    "days_left": 13.781020491030091,
+    "competition": 819,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
     "score": 3.75,
@@ -316,11 +295,32 @@
     "value_usd": 200.0,
     "token": "USDC",
     "deadline": "2026-12-02T20:59:59.000Z",
-    "days_left": 1.7151641608333335,
+    "days_left": 1.6976755951967593,
     "competition": 418,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
     "score": 1.8,
     "is_new": false
+  },
+  {
+    "source": "devpost",
+    "type": "hackathon",
+    "title": "Relate by Neo4j Hackathon",
+    "url": "https://relate.devpost.com/",
+    "sponsor": "Neo4j",
+    "sponsor_verified": false,
+    "value_usd": 0.0,
+    "token": "USD",
+    "deadline": null,
+    "days_left": 11.0,
+    "competition": 1091,
+    "agent_access": "HUMAN_ONLY",
+    "themes": [
+      "Databases",
+      "Machine Learning/AI",
+      "Productivity"
+    ],
+    "score": 0.0,
+    "is_new": true
   }
 ]

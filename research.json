@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 03:50 UTC",
+  "generated_at": "2026-12-01 04:15 UTC",
   "reviewed": 17,
   "agent_allowed": 0,
   "recommendations": [
@@ -13,7 +13,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 41.8,
+      "days_left": 41.7,
       "competition": 89,
       "deadline": "2027-01-11T21:59:59.000Z",
       "source": "superteam-earn",
@@ -53,7 +53,7 @@
     },
     {
       "rank": 4,
-      "fit": 43.64,
+      "fit": 40.0,
       "title": "The PumpCat Ticket Hunt",
       "url": "https://earn.superteam.fun/listings/the-pumpcat-ticket-hunt",
       "value_usd": 80.0,
@@ -61,30 +61,14 @@
       "why": "low competition",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 3.8,
-      "competition": 3,
+      "days_left": 3.7,
+      "competition": 4,
       "deadline": "2026-12-04T21:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
       "rank": 5,
-      "fit": 32.5,
-      "title": "Learn AR with SPECS",
-      "url": "https://learn-specs.devpost.com/",
-      "value_usd": 2500.0,
-      "token": "USD",
-      "why": "verified sponsor",
-      "next_step": "Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.",
-      "effort": "high",
-      "days_left": 7.0,
-      "competition": 743,
-      "deadline": null,
-      "source": "devpost",
-      "agent_access": "HUMAN_ONLY"
-    },
-    {
-      "rank": 6,
       "fit": 16.6,
       "title": "Publish CapsGame Review for Solana Audience (Video or X Thread)",
       "url": "https://earn.superteam.fun/listings/publish-capsgame-review-for-solana-audience-video-or-x-thread",
@@ -100,8 +84,8 @@
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 7,
-      "fit": 6.45,
+      "rank": 6,
+      "fit": 6.44,
       "title": "Create & Earn: Explore TokenPocket\u2019s Transfer Features",
       "url": "https://earn.superteam.fun/listings/create-and-earn-explore-tokenpockets-transfer-features",
       "value_usd": 500.0,
@@ -110,13 +94,13 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 5.9,
-      "competition": 294,
+      "competition": 295,
       "deadline": "2026-12-07T02:30:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "fit": 2.44,
       "title": "Create an Engaging X Thread Introducing Anna AI Messenger",
       "url": "https://earn.superteam.fun/listings/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
@@ -126,13 +110,13 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 13.8,
-      "competition": 817,
+      "competition": 819,
       "deadline": "2026-12-14T22:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "fit": 0.98,
       "title": "Create Content About KriptoK \u00b7 200 USDC Creator Challenge",
       "url": "https://earn.superteam.fun/listings/kriptok-creator-challenge-01",
@@ -152,31 +136,31 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 6504,
+      "competition": 6508,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Kiroween 2026",
       "url": "https://kiroween.devpost.com/",
-      "competition": 21955,
+      "competition": 21975,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 3010,
+      "competition": 3011,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 1662,
+      "competition": 1665,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Reddit\u2019s Game of the Day Hackathon",
       "url": "https://redditgameofday2026.devpost.com/",
-      "competition": 3547,
+      "competition": 3548,
       "reason": "huge pool, but high visible competition"
     }
   ]
