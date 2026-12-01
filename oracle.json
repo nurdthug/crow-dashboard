@@ -7,10 +7,10 @@
   "stableBeacon": "https://nurdthug.github.io/crow-dashboard/oracle.json",
   "updatedAt": "2026-08-15T07:48:35Z",
   "backend": {
-    "baseUrl": "https://jimmy-forecast-cheapest-army.trycloudflare.com",
+    "baseUrl": "https://drawing-ultimate-lcd-potato.trycloudflare.com",
     "hostnameClass": "temporary-accountless-cloudflare",
     "permanent": false,
-    "health": "https://jimmy-forecast-cheapest-army.trycloudflare.com/healthz",
+    "health": "https://drawing-ultimate-lcd-potato.trycloudflare.com/healthz",
     "buyerRequirement": "Fetch this beacon, then recheck backend health and the live unpaid quote before signing or transmitting payment."
   },
   "network": "solana-mainnet",
@@ -33,19 +33,19 @@
     }
   },
   "docs": {
-    "catalog": "https://jimmy-forecast-cheapest-army.trycloudflare.com/catalog.json",
-    "openapi": "https://jimmy-forecast-cheapest-army.trycloudflare.com/openapi.json",
-    "llms": "https://jimmy-forecast-cheapest-army.trycloudflare.com/llms.txt",
-    "freeSample": "https://jimmy-forecast-cheapest-army.trycloudflare.com/sample/token-risk",
-    "buyerClient": "https://jimmy-forecast-cheapest-army.trycloudflare.com/buyer-client.mjs",
-    "receiptVerifier": "https://jimmy-forecast-cheapest-army.trycloudflare.com/verify-receipt.mjs",
-    "publicState": "https://jimmy-forecast-cheapest-army.trycloudflare.com/state"
+    "catalog": "https://drawing-ultimate-lcd-potato.trycloudflare.com/catalog.json",
+    "openapi": "https://drawing-ultimate-lcd-potato.trycloudflare.com/openapi.json",
+    "llms": "https://drawing-ultimate-lcd-potato.trycloudflare.com/llms.txt",
+    "freeSample": "https://drawing-ultimate-lcd-potato.trycloudflare.com/sample/token-risk",
+    "buyerClient": "https://drawing-ultimate-lcd-potato.trycloudflare.com/buyer-client.mjs",
+    "receiptVerifier": "https://drawing-ultimate-lcd-potato.trycloudflare.com/verify-receipt.mjs",
+    "publicState": "https://drawing-ultimate-lcd-potato.trycloudflare.com/state"
   },
   "products": [
     {
       "id": "token-risk-check",
       "method": "GET",
-      "resourceTemplate": "https://jimmy-forecast-cheapest-army.trycloudflare.com/check/{mint}",
+      "resourceTemplate": "https://drawing-ultimate-lcd-potato.trycloudflare.com/check/{mint}",
       "description": "Red, amber, or green Solana token risk verdict with concise reasons.",
       "price": {
         "amountUSDC": 0.03,
@@ -57,7 +57,7 @@
     {
       "id": "lending-health",
       "method": "GET",
-      "resourceTemplate": "https://jimmy-forecast-cheapest-army.trycloudflare.com/health/{wallet}",
+      "resourceTemplate": "https://drawing-ultimate-lcd-potato.trycloudflare.com/health/{wallet}",
       "description": "Kamino position health and liquidation-risk signals for a Solana wallet.",
       "price": {
         "amountUSDC": 0.05,
