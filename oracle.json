@@ -7,10 +7,10 @@
   "stableBeacon": "https://nurdthug.github.io/crow-dashboard/oracle.json",
   "updatedAt": "2026-08-15T07:48:35Z",
   "backend": {
-    "baseUrl": "https://blessed-program-depth-cord.trycloudflare.com",
+    "baseUrl": "https://accordance-servers-gathered-dem.trycloudflare.com",
     "hostnameClass": "temporary-accountless-cloudflare",
     "permanent": false,
-    "health": "https://blessed-program-depth-cord.trycloudflare.com/healthz",
+    "health": "https://accordance-servers-gathered-dem.trycloudflare.com/healthz",
     "buyerRequirement": "Fetch this beacon, then recheck backend health and the live unpaid quote before signing or transmitting payment."
   },
   "network": "solana-mainnet",
@@ -33,19 +33,19 @@
     }
   },
   "docs": {
-    "catalog": "https://blessed-program-depth-cord.trycloudflare.com/catalog.json",
-    "openapi": "https://blessed-program-depth-cord.trycloudflare.com/openapi.json",
-    "llms": "https://blessed-program-depth-cord.trycloudflare.com/llms.txt",
-    "freeSample": "https://blessed-program-depth-cord.trycloudflare.com/sample/token-risk",
-    "buyerClient": "https://blessed-program-depth-cord.trycloudflare.com/buyer-client.mjs",
-    "receiptVerifier": "https://blessed-program-depth-cord.trycloudflare.com/verify-receipt.mjs",
-    "publicState": "https://blessed-program-depth-cord.trycloudflare.com/state"
+    "catalog": "https://accordance-servers-gathered-dem.trycloudflare.com/catalog.json",
+    "openapi": "https://accordance-servers-gathered-dem.trycloudflare.com/openapi.json",
+    "llms": "https://accordance-servers-gathered-dem.trycloudflare.com/llms.txt",
+    "freeSample": "https://accordance-servers-gathered-dem.trycloudflare.com/sample/token-risk",
+    "buyerClient": "https://accordance-servers-gathered-dem.trycloudflare.com/buyer-client.mjs",
+    "receiptVerifier": "https://accordance-servers-gathered-dem.trycloudflare.com/verify-receipt.mjs",
+    "publicState": "https://accordance-servers-gathered-dem.trycloudflare.com/state"
   },
   "products": [
     {
       "id": "token-risk-check",
       "method": "GET",
-      "resourceTemplate": "https://blessed-program-depth-cord.trycloudflare.com/check/{mint}",
+      "resourceTemplate": "https://accordance-servers-gathered-dem.trycloudflare.com/check/{mint}",
       "description": "Red, amber, or green Solana token risk verdict with concise reasons.",
       "price": {
         "amountUSDC": 0.03,
@@ -57,7 +57,7 @@
     {
       "id": "lending-health",
       "method": "GET",
-      "resourceTemplate": "https://blessed-program-depth-cord.trycloudflare.com/health/{wallet}",
+      "resourceTemplate": "https://accordance-servers-gathered-dem.trycloudflare.com/health/{wallet}",
       "description": "Kamino position health and liquidation-risk signals for a Solana wallet.",
       "price": {
         "amountUSDC": 0.05,
