@@ -1,9 +1,9 @@
-# Draft pack — Kiroween 2026
+# Draft pack — QNX Global Hackathon
 
-- Listing: https://kiroween.devpost.com/
-- Value: $100,000 USD
-- Deadline: 4 days left (as of 2026-12-01 04:15 UTC)
-- Fit score: 350 — verified sponsor
+- Listing: https://qnx.devpost.com/
+- Value: $50,000 USD
+- Deadline: 13 days left (as of 2026-12-02 11:46 UTC)
+- Fit score: 175 — verified sponsor
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist
