@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 11:46 UTC",
+  "generated_at": "2026-12-02 11:59 UTC",
   "reviewed": 18,
   "agent_allowed": 0,
   "recommendations": [
@@ -101,7 +101,7 @@
     },
     {
       "rank": 7,
-      "fit": 5.2,
+      "fit": 5.17,
       "title": "Create & Earn: Explore TokenPocket\u2019s Transfer Features",
       "url": "https://earn.superteam.fun/listings/create-and-earn-explore-tokenpockets-transfer-features",
       "value_usd": 500.0,
@@ -110,7 +110,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 4.6,
-      "competition": 367,
+      "competition": 369,
       "deadline": "2026-12-07T02:30:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -152,7 +152,7 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 6837,
+      "competition": 6839,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -164,19 +164,19 @@
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 1847,
+      "competition": 1849,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Kiroween 2026",
       "url": "https://kiroween.devpost.com/",
-      "competition": 22838,
+      "competition": 22839,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Reddit\u2019s Game of the Day Hackathon",
       "url": "https://redditgameofday2026.devpost.com/",
-      "competition": 3803,
+      "competition": 3804,
       "reason": "huge pool, but high visible competition"
     }
   ]

@@ -2,7 +2,7 @@
 
 - Listing: https://cloud9.devpost.com/
 - Value: $25,000 USD
-- Deadline: 30 days left (as of 2026-12-02 11:46 UTC)
+- Deadline: 30 days left (as of 2026-12-02 11:59 UTC)
 - Fit score: 175 — verified sponsor
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
