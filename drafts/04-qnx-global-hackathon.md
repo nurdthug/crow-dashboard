@@ -1,10 +1,10 @@
-# Draft pack — MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share
+# Draft pack — QNX Global Hackathon
 
-- Listing: https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
-- Value: $5,000 USDC
-- Deadline: 40 days left (as of 2026-12-02 11:59 UTC)
-- Fit score: 306 — reasonable EV after competition/deadline adjustment
-- First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
+- Listing: https://qnx.devpost.com/
+- Value: $50,000 USD
+- Deadline: 12 days left (as of 2026-12-03 15:51 UTC)
+- Fit score: 175 — verified sponsor
+- First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist
 - [ ] Read full rules & eligibility (region, KYC, team size)

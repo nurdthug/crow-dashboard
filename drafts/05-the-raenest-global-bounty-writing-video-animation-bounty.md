@@ -2,8 +2,8 @@
 
 - Listing: https://earn.superteam.fun/listings/the-raenest-global-bounty-writing-video-and-animation
 - Value: $13,000 USDC
-- Deadline: 11 days left (as of 2026-12-02 11:59 UTC)
-- Fit score: 156 — reasonable EV after competition/deadline adjustment
+- Deadline: 10 days left (as of 2026-12-03 15:51 UTC)
+- Fit score: 152 — reasonable EV after competition/deadline adjustment
 - First action: Draft script/angle and collect required brand/rule links.
 
 ## Go/no-go checklist
