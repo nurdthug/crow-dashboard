@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 15:51 UTC",
+  "generated_at": "2026-12-03 16:06 UTC",
   "reviewed": 18,
   "agent_allowed": 0,
   "recommendations": [
@@ -13,7 +13,7 @@
       "why": "verified sponsor, low competition",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 6.3,
+      "days_left": 6.2,
       "competition": 5,
       "deadline": "2026-12-09T21:59:59.999Z",
       "source": "superteam-earn",
@@ -29,7 +29,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 39.3,
+      "days_left": 39.2,
       "competition": 91,
       "deadline": "2027-01-11T21:59:59.000Z",
       "source": "superteam-earn",
@@ -69,7 +69,7 @@
     },
     {
       "rank": 5,
-      "fit": 13.0,
+      "fit": 12.92,
       "title": "Publish CapsGame Review for Solana Audience (Video or X Thread)",
       "url": "https://earn.superteam.fun/listings/publish-capsgame-review-for-solana-audience-video-or-x-thread",
       "value_usd": 500.0,
@@ -78,7 +78,7 @@
       "next_step": "Draft script/angle and collect required brand/rule links.",
       "effort": "low-medium",
       "days_left": 4.0,
-      "competition": 172,
+      "competition": 173,
       "deadline": "2026-12-07T16:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -93,7 +93,7 @@
       "why": "urgent",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 1.3,
+      "days_left": 1.2,
       "competition": 29,
       "deadline": "2026-12-04T21:59:59.000Z",
       "source": "superteam-earn",
@@ -117,7 +117,7 @@
     },
     {
       "rank": 8,
-      "fit": 3.15,
+      "fit": 3.13,
       "title": "Create an Engaging X Thread Introducing Aqevu",
       "url": "https://earn.superteam.fun/listings/create-an-engaging-x-thread-introducing-aqevu",
       "value_usd": 450.0,
@@ -126,7 +126,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 2.3,
-      "competition": 226,
+      "competition": 227,
       "deadline": "2026-12-05T22:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -152,25 +152,25 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 7208,
+      "competition": 7210,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 3445,
+      "competition": 3446,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Kiroween 2026",
       "url": "https://kiroween.devpost.com/",
-      "competition": 23077,
+      "competition": 23082,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Reddit\u2019s Game of the Day Hackathon",
       "url": "https://redditgameofday2026.devpost.com/",
-      "competition": 4029,
+      "competition": 4037,
       "reason": "huge pool, but high visible competition"
     },
     {

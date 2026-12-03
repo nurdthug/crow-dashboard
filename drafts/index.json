@@ -17,7 +17,7 @@
   "token": "USDG",
   "fit": 338.46,
   "kind": "generic",
-  "days_left": 6.256091160833333
+  "days_left": 6.245652083240741
  },
  {
   "file": "drafts/03-multihopper-build-route-challenge-up-to-50-000-revenue-share.md",
@@ -27,7 +27,7 @@
   "token": "USDC",
   "fit": 303.03,
   "kind": "build",
-  "days_left": 39.256079598333336
+  "days_left": 39.24564052074074
  },
  {
   "file": "drafts/04-qnx-global-hackathon.md",
@@ -47,6 +47,6 @@
   "token": "USDC",
   "fit": 152.1,
   "kind": "content",
-  "days_left": 10.297746265
+  "days_left": 10.287307187407407
  }
 ]
