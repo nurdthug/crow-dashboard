@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 21:28 UTC",
+  "generated_at": "2026-12-04 21:40 UTC",
   "reviewed": 18,
   "agent_allowed": 0,
   "recommendations": [
@@ -110,7 +110,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 1.1,
-      "competition": 336,
+      "competition": 337,
       "deadline": "2026-12-05T22:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -152,31 +152,31 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 7532,
+      "competition": 7533,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Kiroween 2026",
       "url": "https://kiroween.devpost.com/",
-      "competition": 23397,
+      "competition": 23402,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 3670,
+      "competition": 3671,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Reddit\u2019s Game of the Day Hackathon",
       "url": "https://redditgameofday2026.devpost.com/",
-      "competition": 4244,
+      "competition": 4245,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Deck the Pixels",
       "url": "https://deckthepixels.devpost.com/",
-      "competition": 3355,
+      "competition": 3356,
       "reason": "huge pool, but high visible competition"
     }
   ]

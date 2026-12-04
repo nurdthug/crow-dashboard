@@ -2,7 +2,7 @@
 
 - Listing: https://kiroween.devpost.com/
 - Value: $100,000 USD
-- Deadline: no deadline listed (as of 2026-12-04 21:28 UTC)
+- Deadline: no deadline listed (as of 2026-12-04 21:40 UTC)
 - Fit score: 280 — verified sponsor
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
