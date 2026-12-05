@@ -1,9 +1,9 @@
-# Draft pack — Kiroween 2026
+# Draft pack — Twilio Voice AI Hackathon
 
-- Listing: https://kiroween.devpost.com/
-- Value: $100,000 USD
-- Deadline: no deadline listed (as of 2026-12-04 21:40 UTC)
-- Fit score: 280 — verified sponsor
+- Listing: https://twilio.devpost.com/
+- Value: $30,000 USD
+- Deadline: 60 days left (as of 2026-12-05 21:16 UTC)
+- Fit score: 210 — verified sponsor
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist

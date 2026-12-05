@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 21:40 UTC",
-  "reviewed": 18,
+  "generated_at": "2026-12-05 21:16 UTC",
+  "reviewed": 17,
   "agent_allowed": 0,
   "recommendations": [
     {
@@ -13,7 +13,7 @@
       "why": "verified sponsor, low competition",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 5.0,
+      "days_left": 4.0,
       "competition": 6,
       "deadline": "2026-12-09T21:59:59.999Z",
       "source": "superteam-earn",
@@ -29,7 +29,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 38.0,
+      "days_left": 37.0,
       "competition": 92,
       "deadline": "2027-01-11T21:59:59.000Z",
       "source": "superteam-earn",
@@ -45,8 +45,8 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Draft script/angle and collect required brand/rule links.",
       "effort": "low-medium",
-      "days_left": 9.1,
-      "competition": 447,
+      "days_left": 8.1,
+      "competition": 468,
       "deadline": "2026-12-13T22:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -61,7 +61,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 20.1,
+      "days_left": 19.1,
       "competition": 34,
       "deadline": "2026-12-24T22:59:59.000Z",
       "source": "superteam-earn",
@@ -69,7 +69,7 @@
     },
     {
       "rank": 5,
-      "fit": 4.47,
+      "fit": 3.98,
       "title": "Publish CapsGame Review for Solana Audience (Video or X Thread)",
       "url": "https://earn.superteam.fun/listings/publish-capsgame-review-for-solana-audience-video-or-x-thread",
       "value_usd": 500.0,
@@ -77,8 +77,8 @@
       "why": "urgent",
       "next_step": "Draft script/angle and collect required brand/rule links.",
       "effort": "low-medium",
-      "days_left": 2.8,
-      "competition": 212,
+      "days_left": 1.8,
+      "competition": 239,
       "deadline": "2026-12-07T16:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -93,30 +93,14 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 10.1,
-      "competition": 935,
+      "days_left": 9.1,
+      "competition": 963,
       "deadline": "2026-12-14T22:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
       "rank": 7,
-      "fit": 2.14,
-      "title": "Create an Engaging X Thread Introducing Aqevu",
-      "url": "https://earn.superteam.fun/listings/create-an-engaging-x-thread-introducing-aqevu",
-      "value_usd": 450.0,
-      "token": "USDC",
-      "why": "urgent",
-      "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
-      "effort": "medium",
-      "days_left": 1.1,
-      "competition": 337,
-      "deadline": "2026-12-05T22:59:59.999Z",
-      "source": "superteam-earn",
-      "agent_access": "HUMAN_ONLY"
-    },
-    {
-      "rank": 8,
       "fit": 2.05,
       "title": "Create & Earn: Explore TokenPocket\u2019s Transfer Features",
       "url": "https://earn.superteam.fun/listings/create-and-earn-explore-tokenpockets-transfer-features",
@@ -125,25 +109,25 @@
       "why": "urgent",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 2.2,
-      "competition": 522,
+      "days_left": 1.2,
+      "competition": 591,
       "deadline": "2026-12-07T02:30:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 9,
-      "fit": 0.39,
-      "title": "The PumpCat Ticket Hunt",
-      "url": "https://earn.superteam.fun/listings/the-pumpcat-ticket-hunt",
-      "value_usd": 80.0,
+      "rank": 8,
+      "fit": 0.22,
+      "title": "Create an Engaging X Thread Introducing Aqevu",
+      "url": "https://earn.superteam.fun/listings/create-an-engaging-x-thread-introducing-aqevu",
+      "value_usd": 450.0,
       "token": "USDC",
       "why": "urgent",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 0.0,
-      "competition": 53,
-      "deadline": "2026-12-04T21:59:59.000Z",
+      "days_left": 0.1,
+      "competition": 439,
+      "deadline": "2026-12-05T22:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     }
@@ -152,31 +136,31 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 7533,
+      "competition": 7785,
       "reason": "huge pool, but high visible competition"
     },
     {
-      "title": "Kiroween 2026",
-      "url": "https://kiroween.devpost.com/",
-      "competition": 23402,
+      "title": "Twilio Voice AI Hackathon",
+      "url": "https://twilio.devpost.com/",
+      "competition": 1246,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 3671,
+      "competition": 3809,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Reddit\u2019s Game of the Day Hackathon",
       "url": "https://redditgameofday2026.devpost.com/",
-      "competition": 4245,
+      "competition": 4425,
       "reason": "huge pool, but high visible competition"
     },
     {
-      "title": "Deck the Pixels",
-      "url": "https://deckthepixels.devpost.com/",
-      "competition": 3356,
+      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "url": "https://cloud9.devpost.com/",
+      "competition": 2225,
       "reason": "huge pool, but high visible competition"
     }
   ]
