@@ -2,7 +2,7 @@
 
 - Listing: https://earn.superteam.fun/listings/best-ukrainian-student-projects-dev3pack-hackathon
 - Value: $550 USDG
-- Deadline: 4 days left (as of 2026-12-05 21:32 UTC)
+- Deadline: 3 days left (as of 2026-12-06 21:16 UTC)
 - Fit score: 314 — verified sponsor, low competition
 - First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
 
