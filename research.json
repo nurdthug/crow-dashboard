@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 21:16 UTC",
+  "generated_at": "2026-12-06 21:30 UTC",
   "reviewed": 16,
   "agent_allowed": 0,
   "recommendations": [
@@ -78,7 +78,7 @@
       "next_step": "Draft script/angle and collect required brand/rule links.",
       "effort": "low-medium",
       "days_left": 0.8,
-      "competition": 268,
+      "competition": 269,
       "deadline": "2026-12-07T16:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -104,25 +104,25 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 8104,
+      "competition": 8106,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 1623,
+      "competition": 1626,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 3933,
+      "competition": 3935,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 2338,
+      "competition": 2340,
       "reason": "huge pool, but high visible competition"
     },
     {
