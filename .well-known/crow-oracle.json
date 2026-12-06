@@ -7,10 +7,10 @@
   "stableBeacon": "https://nurdthug.github.io/crow-dashboard/oracle.json",
   "updatedAt": "2026-08-15T07:48:35Z",
   "backend": {
-    "baseUrl": "https://missed-ronald-trunk-perfectly.trycloudflare.com",
+    "baseUrl": "https://understood-forwarding-usgs-sara.trycloudflare.com",
     "hostnameClass": "temporary-accountless-cloudflare",
     "permanent": false,
-    "health": "https://missed-ronald-trunk-perfectly.trycloudflare.com/healthz",
+    "health": "https://understood-forwarding-usgs-sara.trycloudflare.com/healthz",
     "buyerRequirement": "Fetch this beacon, then recheck backend health and the live unpaid quote before signing or transmitting payment."
   },
   "network": "solana-mainnet",
@@ -33,19 +33,19 @@
     }
   },
   "docs": {
-    "catalog": "https://missed-ronald-trunk-perfectly.trycloudflare.com/catalog.json",
-    "openapi": "https://missed-ronald-trunk-perfectly.trycloudflare.com/openapi.json",
-    "llms": "https://missed-ronald-trunk-perfectly.trycloudflare.com/llms.txt",
-    "freeSample": "https://missed-ronald-trunk-perfectly.trycloudflare.com/sample/token-risk",
-    "buyerClient": "https://missed-ronald-trunk-perfectly.trycloudflare.com/buyer-client.mjs",
-    "receiptVerifier": "https://missed-ronald-trunk-perfectly.trycloudflare.com/verify-receipt.mjs",
-    "publicState": "https://missed-ronald-trunk-perfectly.trycloudflare.com/state"
+    "catalog": "https://understood-forwarding-usgs-sara.trycloudflare.com/catalog.json",
+    "openapi": "https://understood-forwarding-usgs-sara.trycloudflare.com/openapi.json",
+    "llms": "https://understood-forwarding-usgs-sara.trycloudflare.com/llms.txt",
+    "freeSample": "https://understood-forwarding-usgs-sara.trycloudflare.com/sample/token-risk",
+    "buyerClient": "https://understood-forwarding-usgs-sara.trycloudflare.com/buyer-client.mjs",
+    "receiptVerifier": "https://understood-forwarding-usgs-sara.trycloudflare.com/verify-receipt.mjs",
+    "publicState": "https://understood-forwarding-usgs-sara.trycloudflare.com/state"
   },
   "products": [
     {
       "id": "token-risk-check",
       "method": "GET",
-      "resourceTemplate": "https://missed-ronald-trunk-perfectly.trycloudflare.com/check/{mint}",
+      "resourceTemplate": "https://understood-forwarding-usgs-sara.trycloudflare.com/check/{mint}",
       "description": "Red, amber, or green Solana token risk verdict with concise reasons.",
       "price": {
         "amountUSDC": 0.03,
@@ -57,7 +57,7 @@
     {
       "id": "lending-health",
       "method": "GET",
-      "resourceTemplate": "https://missed-ronald-trunk-perfectly.trycloudflare.com/health/{wallet}",
+      "resourceTemplate": "https://understood-forwarding-usgs-sara.trycloudflare.com/health/{wallet}",
       "description": "Kamino position health and liquidation-risk signals for a Solana wallet.",
       "price": {
         "amountUSDC": 0.05,
