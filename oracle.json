@@ -7,10 +7,10 @@
   "stableBeacon": "https://nurdthug.github.io/crow-dashboard/oracle.json",
   "updatedAt": "2026-08-15T07:48:35Z",
   "backend": {
-    "baseUrl": "https://destinations-rachel-king-instantly.trycloudflare.com",
+    "baseUrl": "https://pin-tons-notebook-authorization.trycloudflare.com",
     "hostnameClass": "temporary-accountless-cloudflare",
     "permanent": false,
-    "health": "https://destinations-rachel-king-instantly.trycloudflare.com/healthz",
+    "health": "https://pin-tons-notebook-authorization.trycloudflare.com/healthz",
     "buyerRequirement": "Fetch this beacon, then recheck backend health and the live unpaid quote before signing or transmitting payment."
   },
   "network": "solana-mainnet",
@@ -33,19 +33,19 @@
     }
   },
   "docs": {
-    "catalog": "https://destinations-rachel-king-instantly.trycloudflare.com/catalog.json",
-    "openapi": "https://destinations-rachel-king-instantly.trycloudflare.com/openapi.json",
-    "llms": "https://destinations-rachel-king-instantly.trycloudflare.com/llms.txt",
-    "freeSample": "https://destinations-rachel-king-instantly.trycloudflare.com/sample/token-risk",
-    "buyerClient": "https://destinations-rachel-king-instantly.trycloudflare.com/buyer-client.mjs",
-    "receiptVerifier": "https://destinations-rachel-king-instantly.trycloudflare.com/verify-receipt.mjs",
-    "publicState": "https://destinations-rachel-king-instantly.trycloudflare.com/state"
+    "catalog": "https://pin-tons-notebook-authorization.trycloudflare.com/catalog.json",
+    "openapi": "https://pin-tons-notebook-authorization.trycloudflare.com/openapi.json",
+    "llms": "https://pin-tons-notebook-authorization.trycloudflare.com/llms.txt",
+    "freeSample": "https://pin-tons-notebook-authorization.trycloudflare.com/sample/token-risk",
+    "buyerClient": "https://pin-tons-notebook-authorization.trycloudflare.com/buyer-client.mjs",
+    "receiptVerifier": "https://pin-tons-notebook-authorization.trycloudflare.com/verify-receipt.mjs",
+    "publicState": "https://pin-tons-notebook-authorization.trycloudflare.com/state"
   },
   "products": [
     {
       "id": "token-risk-check",
       "method": "GET",
-      "resourceTemplate": "https://destinations-rachel-king-instantly.trycloudflare.com/check/{mint}",
+      "resourceTemplate": "https://pin-tons-notebook-authorization.trycloudflare.com/check/{mint}",
       "description": "Red, amber, or green Solana token risk verdict with concise reasons.",
       "price": {
         "amountUSDC": 0.03,
@@ -57,7 +57,7 @@
     {
       "id": "lending-health",
       "method": "GET",
-      "resourceTemplate": "https://destinations-rachel-king-instantly.trycloudflare.com/health/{wallet}",
+      "resourceTemplate": "https://pin-tons-notebook-authorization.trycloudflare.com/health/{wallet}",
       "description": "Kamino position health and liquidation-risk signals for a Solana wallet.",
       "price": {
         "amountUSDC": 0.05,
