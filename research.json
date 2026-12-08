@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 02:58 UTC",
+  "generated_at": "2026-12-08 03:12 UTC",
   "reviewed": 14,
   "agent_allowed": 0,
   "recommendations": [
@@ -14,7 +14,7 @@
       "next_step": "Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.",
       "effort": "high",
       "days_left": 60.0,
-      "competition": 808,
+      "competition": 809,
       "deadline": null,
       "source": "devpost",
       "agent_access": "HUMAN_ONLY"
@@ -69,7 +69,7 @@
     },
     {
       "rank": 5,
-      "fit": 61.76,
+      "fit": 60.0,
       "title": "Write the Best X Thread or Article About Corium",
       "url": "https://earn.superteam.fun/listings/write-the-best-x-thread-or-article-about-corium",
       "value_usd": 350.0,
@@ -78,7 +78,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 6.8,
-      "competition": 26,
+      "competition": 27,
       "deadline": "2026-12-14T22:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -88,31 +88,31 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 8472,
+      "competition": 8473,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 4093,
+      "competition": 4094,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 2205,
+      "competition": 2207,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 2511,
+      "competition": 2512,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Reddit\u2019s Game of the Day Hackathon",
       "url": "https://redditgameofday2026.devpost.com/",
-      "competition": 4921,
+      "competition": 4922,
       "reason": "huge pool, but high visible competition"
     }
   ]
