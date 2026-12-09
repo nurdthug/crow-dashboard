@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-08 03:12 UTC",
-  "reviewed": 14,
+  "generated_at": "2026-12-09 00:04 UTC",
+  "reviewed": 15,
   "agent_allowed": 0,
   "recommendations": [
     {
       "rank": 1,
-      "fit": 497.25,
-      "title": "Build with AI - PICO Space Program",
-      "url": "https://pico-space-program.devpost.com/",
-      "value_usd": 51000.0,
-      "token": "USD",
-      "why": "reasonable EV after competition/deadline adjustment",
-      "next_step": "Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.",
+      "fit": 421.05,
+      "title": "Build Station: Winter Challenge | Race Updates",
+      "url": "https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates",
+      "value_usd": 1000.0,
+      "token": "USDC",
+      "why": "verified sponsor",
+      "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 60.0,
-      "competition": 809,
-      "deadline": null,
-      "source": "devpost",
+      "days_left": 41.7,
+      "competition": 11,
+      "deadline": "2027-01-19T16:59:59.000Z",
+      "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
       "rank": 2,
-      "fit": 294.12,
+      "fit": 283.02,
       "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
       "url": "https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
       "value_usd": 5000.0,
@@ -29,8 +29,8 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 34.8,
-      "competition": 94,
+      "days_left": 33.9,
+      "competition": 98,
       "deadline": "2027-01-11T21:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -45,15 +45,15 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Draft script/angle and collect required brand/rule links.",
       "effort": "low-medium",
-      "days_left": 5.8,
-      "competition": 510,
+      "days_left": 5.0,
+      "competition": 532,
       "deadline": "2026-12-13T22:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
       "rank": 4,
-      "fit": 68.18,
+      "fit": 66.67,
       "title": "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards",
       "url": "https://earn.superteam.fun/listings/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
       "value_usd": 500.0,
@@ -61,15 +61,15 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 16.8,
-      "competition": 36,
+      "days_left": 16.0,
+      "competition": 37,
       "deadline": "2026-12-24T22:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
       "rank": 5,
-      "fit": 60.0,
+      "fit": 23.86,
       "title": "Write the Best X Thread or Article About Corium",
       "url": "https://earn.superteam.fun/listings/write-the-best-x-thread-or-article-about-corium",
       "value_usd": 350.0,
@@ -77,8 +77,8 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 6.8,
-      "competition": 27,
+      "days_left": 6.0,
+      "competition": 80,
       "deadline": "2026-12-14T22:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -88,31 +88,31 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 8473,
+      "competition": 8760,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 4094,
+      "competition": 4218,
+      "reason": "huge pool, but high visible competition"
+    },
+    {
+      "title": "UGREEN Hackathon 2026 on AI NAS",
+      "url": "https://ugreenhackathon.devpost.com/",
+      "competition": 2804,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 2207,
+      "competition": 2509,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 2512,
-      "reason": "huge pool, but high visible competition"
-    },
-    {
-      "title": "Reddit\u2019s Game of the Day Hackathon",
-      "url": "https://redditgameofday2026.devpost.com/",
-      "competition": 4922,
+      "competition": 2616,
       "reason": "huge pool, but high visible competition"
     }
   ]
