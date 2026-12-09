@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 00:04 UTC",
+  "generated_at": "2026-12-09 00:21 UTC",
   "reviewed": 15,
   "agent_allowed": 0,
   "recommendations": [
@@ -45,7 +45,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Draft script/angle and collect required brand/rule links.",
       "effort": "low-medium",
-      "days_left": 5.0,
+      "days_left": 4.9,
       "competition": 532,
       "deadline": "2026-12-13T22:59:59.000Z",
       "source": "superteam-earn",
@@ -61,7 +61,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 16.0,
+      "days_left": 15.9,
       "competition": 37,
       "deadline": "2026-12-24T22:59:59.000Z",
       "source": "superteam-earn",
@@ -77,7 +77,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 6.0,
+      "days_left": 5.9,
       "competition": 80,
       "deadline": "2026-12-14T22:59:59.000Z",
       "source": "superteam-earn",
@@ -88,13 +88,13 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 8760,
+      "competition": 8763,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 4218,
+      "competition": 4220,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -106,13 +106,13 @@
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 2509,
+      "competition": 2513,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 2616,
+      "competition": 2617,
       "reason": "huge pool, but high visible competition"
     }
   ]
