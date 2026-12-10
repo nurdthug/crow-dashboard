@@ -7,10 +7,10 @@
   "stableBeacon": "https://nurdthug.github.io/crow-dashboard/oracle.json",
   "updatedAt": "2026-08-15T07:48:35Z",
   "backend": {
-    "baseUrl": "https://knitting-journalist-prairie-fellowship.trycloudflare.com",
+    "baseUrl": "https://tonight-air-leave-opposition.trycloudflare.com",
     "hostnameClass": "temporary-accountless-cloudflare",
     "permanent": false,
-    "health": "https://knitting-journalist-prairie-fellowship.trycloudflare.com/healthz",
+    "health": "https://tonight-air-leave-opposition.trycloudflare.com/healthz",
     "buyerRequirement": "Fetch this beacon, then recheck backend health and the live unpaid quote before signing or transmitting payment."
   },
   "network": "solana-mainnet",
@@ -33,19 +33,19 @@
     }
   },
   "docs": {
-    "catalog": "https://knitting-journalist-prairie-fellowship.trycloudflare.com/catalog.json",
-    "openapi": "https://knitting-journalist-prairie-fellowship.trycloudflare.com/openapi.json",
-    "llms": "https://knitting-journalist-prairie-fellowship.trycloudflare.com/llms.txt",
-    "freeSample": "https://knitting-journalist-prairie-fellowship.trycloudflare.com/sample/token-risk",
-    "buyerClient": "https://knitting-journalist-prairie-fellowship.trycloudflare.com/buyer-client.mjs",
-    "receiptVerifier": "https://knitting-journalist-prairie-fellowship.trycloudflare.com/verify-receipt.mjs",
-    "publicState": "https://knitting-journalist-prairie-fellowship.trycloudflare.com/state"
+    "catalog": "https://tonight-air-leave-opposition.trycloudflare.com/catalog.json",
+    "openapi": "https://tonight-air-leave-opposition.trycloudflare.com/openapi.json",
+    "llms": "https://tonight-air-leave-opposition.trycloudflare.com/llms.txt",
+    "freeSample": "https://tonight-air-leave-opposition.trycloudflare.com/sample/token-risk",
+    "buyerClient": "https://tonight-air-leave-opposition.trycloudflare.com/buyer-client.mjs",
+    "receiptVerifier": "https://tonight-air-leave-opposition.trycloudflare.com/verify-receipt.mjs",
+    "publicState": "https://tonight-air-leave-opposition.trycloudflare.com/state"
   },
   "products": [
     {
       "id": "token-risk-check",
       "method": "GET",
-      "resourceTemplate": "https://knitting-journalist-prairie-fellowship.trycloudflare.com/check/{mint}",
+      "resourceTemplate": "https://tonight-air-leave-opposition.trycloudflare.com/check/{mint}",
       "description": "Red, amber, or green Solana token risk verdict with concise reasons.",
       "price": {
         "amountUSDC": 0.03,
@@ -57,7 +57,7 @@
     {
       "id": "lending-health",
       "method": "GET",
-      "resourceTemplate": "https://knitting-journalist-prairie-fellowship.trycloudflare.com/health/{wallet}",
+      "resourceTemplate": "https://tonight-air-leave-opposition.trycloudflare.com/health/{wallet}",
       "description": "Kamino position health and liquidation-risk signals for a Solana wallet.",
       "price": {
         "amountUSDC": 0.05,
