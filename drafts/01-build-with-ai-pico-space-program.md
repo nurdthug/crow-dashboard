@@ -1,9 +1,9 @@
-# Draft pack — QNX Global Hackathon
+# Draft pack — Build with AI - PICO Space Program
 
-- Listing: https://qnx.devpost.com/
-- Value: $50,000 USD
-- Deadline: 7 days left (as of 2026-12-09 00:21 UTC)
-- Fit score: 175 — verified sponsor
+- Listing: https://pico-space-program.devpost.com/
+- Value: $51,000 USD
+- Deadline: 60 days left (as of 2026-12-10 04:08 UTC)
+- Fit score: 497 — reasonable EV after competition/deadline adjustment
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist

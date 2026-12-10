@@ -1,9 +1,9 @@
-# Draft pack — MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share
+# Draft pack — Build Station: Winter Challenge | Race Updates
 
-- Listing: https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
-- Value: $5,000 USDC
-- Deadline: 34 days left (as of 2026-12-09 00:21 UTC)
-- Fit score: 283 — reasonable EV after competition/deadline adjustment
+- Listing: https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates
+- Value: $1,000 USDC
+- Deadline: 41 days left (as of 2026-12-10 04:08 UTC)
+- Fit score: 286 — verified sponsor
 - First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
 
 ## Go/no-go checklist

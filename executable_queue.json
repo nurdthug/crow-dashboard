@@ -1,21 +1,7 @@
 {
- "generated": "2026-12-09T00:21:53+00:00",
- "count": 2,
+ "generated": "2026-12-10T04:08:06+00:00",
+ "count": 1,
  "items": [
-  {
-   "lane": "github_pr",
-   "title": "[wildcard] The expressiveness census: port real Go programs to .hy and count what Tier-0 forces you to rewrite",
-   "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4739",
-   "repo": "limitlessprojects/Go-Hybrid",
-   "issue_number": 4739,
-   "value_usd": 250,
-   "labels": [
-    "\ud83d\udc8e bounty",
-    "wildcard"
-   ],
-   "small": false,
-   "created": "2026-11-24T05:37:38Z"
-  },
   {
    "lane": "github_pr",
    "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",

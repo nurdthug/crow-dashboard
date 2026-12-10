@@ -1,10 +1,10 @@
-# Draft pack — Build Station: Winter Challenge | Race Updates
+# Draft pack — QNX Global Hackathon
 
-- Listing: https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates
-- Value: $1,000 USDC
-- Deadline: 42 days left (as of 2026-12-09 00:21 UTC)
-- Fit score: 421 — verified sponsor
-- First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
+- Listing: https://qnx.devpost.com/
+- Value: $50,000 USD
+- Deadline: 6 days left (as of 2026-12-10 04:08 UTC)
+- Fit score: 175 — verified sponsor
+- First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist
 - [ ] Read full rules & eligibility (region, KYC, team size)
