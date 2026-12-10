@@ -20,24 +20,24 @@
   "days_left": 13.0
  },
  {
-  "file": "drafts/03-build-station-winter-challenge-race-updates.md",
-  "title": "Build Station: Winter Challenge | Race Updates",
-  "url": "https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates",
-  "value_usd": 1000.0,
-  "token": "USDC",
-  "fit": 285.71,
-  "kind": "build",
-  "days_left": 40.536056314513885
- },
- {
-  "file": "drafts/04-multihopper-build-route-challenge-up-to-50-000-revenue-share.md",
+  "file": "drafts/03-multihopper-build-route-challenge-up-to-50-000-revenue-share.md",
   "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
   "url": "https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
   "value_usd": 5000.0,
   "token": "USDC",
   "fit": 283.02,
   "kind": "build",
-  "days_left": 32.74438964784722
+  "days_left": 32.722135558564815
+ },
+ {
+  "file": "drafts/04-build-station-winter-challenge-race-updates.md",
+  "title": "Build Station: Winter Challenge | Race Updates",
+  "url": "https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates",
+  "value_usd": 1000.0,
+  "token": "USDC",
+  "fit": 275.86,
+  "kind": "build",
+  "days_left": 40.51380222523149
  },
  {
   "file": "drafts/05-qnx-global-hackathon.md",
