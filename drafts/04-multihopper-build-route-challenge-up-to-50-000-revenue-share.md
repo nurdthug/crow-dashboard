@@ -1,10 +1,10 @@
-# Draft pack — Codegeist 2026: Build with context. Ship with confidence.
+# Draft pack — MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share
 
-- Listing: https://codegeist2026.devpost.com/
-- Value: $120,000 USD
-- Deadline: 13 days left (as of 2026-12-10 04:40 UTC)
-- Fit score: 420 — verified sponsor
-- First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
+- Listing: https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
+- Value: $5,000 USDC
+- Deadline: 32 days left (as of 2026-12-11 06:34 UTC)
+- Fit score: 278 — reasonable EV after competition/deadline adjustment
+- First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
 
 ## Go/no-go checklist
 - [ ] Read full rules & eligibility (region, KYC, team size)

@@ -1,19 +1,5 @@
 {
- "generated": "2026-12-10T04:40:09+00:00",
- "count": 1,
- "items": [
-  {
-   "lane": "github_pr",
-   "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-   "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
-   "repo": "madin-ll/bounty-pipeline-e2e-verify",
-   "issue_number": 1,
-   "value_usd": 50,
-   "labels": [
-    "\ud83d\udc8e bounty"
-   ],
-   "small": false,
-   "created": "2026-11-24T13:30:46Z"
-  }
- ]
+ "generated": "2026-12-11T06:34:46+00:00",
+ "count": 0,
+ "items": []
 }
