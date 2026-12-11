@@ -7,10 +7,10 @@
   "stableBeacon": "https://nurdthug.github.io/crow-dashboard/oracle.json",
   "updatedAt": "2026-08-15T07:48:35Z",
   "backend": {
-    "baseUrl": "https://decorative-writes-dish-general.trycloudflare.com",
+    "baseUrl": "https://audio-disks-capital-alexandria.trycloudflare.com",
     "hostnameClass": "temporary-accountless-cloudflare",
     "permanent": false,
-    "health": "https://decorative-writes-dish-general.trycloudflare.com/healthz",
+    "health": "https://audio-disks-capital-alexandria.trycloudflare.com/healthz",
     "buyerRequirement": "Fetch this beacon, then recheck backend health and the live unpaid quote before signing or transmitting payment."
   },
   "network": "solana-mainnet",
@@ -33,19 +33,19 @@
     }
   },
   "docs": {
-    "catalog": "https://decorative-writes-dish-general.trycloudflare.com/catalog.json",
-    "openapi": "https://decorative-writes-dish-general.trycloudflare.com/openapi.json",
-    "llms": "https://decorative-writes-dish-general.trycloudflare.com/llms.txt",
-    "freeSample": "https://decorative-writes-dish-general.trycloudflare.com/sample/token-risk",
-    "buyerClient": "https://decorative-writes-dish-general.trycloudflare.com/buyer-client.mjs",
-    "receiptVerifier": "https://decorative-writes-dish-general.trycloudflare.com/verify-receipt.mjs",
-    "publicState": "https://decorative-writes-dish-general.trycloudflare.com/state"
+    "catalog": "https://audio-disks-capital-alexandria.trycloudflare.com/catalog.json",
+    "openapi": "https://audio-disks-capital-alexandria.trycloudflare.com/openapi.json",
+    "llms": "https://audio-disks-capital-alexandria.trycloudflare.com/llms.txt",
+    "freeSample": "https://audio-disks-capital-alexandria.trycloudflare.com/sample/token-risk",
+    "buyerClient": "https://audio-disks-capital-alexandria.trycloudflare.com/buyer-client.mjs",
+    "receiptVerifier": "https://audio-disks-capital-alexandria.trycloudflare.com/verify-receipt.mjs",
+    "publicState": "https://audio-disks-capital-alexandria.trycloudflare.com/state"
   },
   "products": [
     {
       "id": "token-risk-check",
       "method": "GET",
-      "resourceTemplate": "https://decorative-writes-dish-general.trycloudflare.com/check/{mint}",
+      "resourceTemplate": "https://audio-disks-capital-alexandria.trycloudflare.com/check/{mint}",
       "description": "Red, amber, or green Solana token risk verdict with concise reasons.",
       "price": {
         "amountUSDC": 0.03,
@@ -57,7 +57,7 @@
     {
       "id": "lending-health",
       "method": "GET",
-      "resourceTemplate": "https://decorative-writes-dish-general.trycloudflare.com/health/{wallet}",
+      "resourceTemplate": "https://audio-disks-capital-alexandria.trycloudflare.com/health/{wallet}",
       "description": "Kamino position health and liquidation-risk signals for a Solana wallet.",
       "price": {
         "amountUSDC": 0.05,
