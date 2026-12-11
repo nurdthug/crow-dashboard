@@ -3,6 +3,7 @@
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { isDeepStrictEqual } from "node:util";
 
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const REPO_DIR = path.resolve(SCRIPT_DIR, "..");
@@ -39,8 +40,13 @@ export function parseArgs(args) {
     urlFile: "/tmp/crow-oracle-public-url",
     output: path.join(REPO_DIR, "oracle.json"),
     wellKnown: path.join(REPO_DIR, ".well-known", "crow-oracle.json"),
+    checkOnly: false,
   };
   for (let index = 0; index < args.length; index += 1) {
+    if (args[index] === "--check-only") {
+      options.checkOnly = true;
+      continue;
+    }
     const key = { "--url-file": "urlFile", "--output": "output", "--well-known": "wellKnown" }[args[index]];
     if (!key || !args[index + 1]) fail("invalid command-line option");
     options[key] = path.resolve(args[index + 1]);
@@ -208,19 +214,23 @@ export async function syncFromUrlFile({
   urlFile,
   output,
   wellKnown,
+  checkOnly = false,
   fetchImpl = fetch,
   now = () => new Date(),
 } = {}) {
   const baseUrl = await readFile(urlFile, "utf8");
   const probe = await probeOracle(baseUrl, { fetchImpl });
-  let updatedAt = now().toISOString();
+  let beacon = buildBeacon(probe, { updatedAt: now().toISOString() });
+  if (checkOnly) return { changed: false, beacon };
   try {
     const existing = JSON.parse(await readFile(output, "utf8"));
-    if (typeof existing.updatedAt === "string") updatedAt = existing.updatedAt;
+    if (typeof existing.updatedAt === "string") {
+      const previousTimestamp = { ...beacon, updatedAt: existing.updatedAt };
+      if (isDeepStrictEqual(existing, previousTimestamp)) beacon = previousTimestamp;
+    }
   } catch {
-    // New beacon gets a fresh timestamp.
+    // New or invalid beacon gets a fresh timestamp.
   }
-  const beacon = buildBeacon(probe, { updatedAt });
   const text = `${JSON.stringify(beacon, null, 2)}\n`;
   const outputChanged = await writeIfChanged(output, text);
   const wellKnownChanged = await writeIfChanged(wellKnown, text);
