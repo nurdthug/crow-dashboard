@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 06:34 UTC",
+  "generated_at": "2026-12-11 06:48 UTC",
   "reviewed": 17,
   "agent_allowed": 0,
   "recommendations": [
@@ -30,7 +30,7 @@
       "next_step": "Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.",
       "effort": "high",
       "days_left": 60.0,
-      "competition": 966,
+      "competition": 967,
       "deadline": null,
       "source": "devpost",
       "agent_access": "HUMAN_ONLY"
@@ -78,7 +78,7 @@
       "next_step": "Draft script/angle and collect required brand/rule links.",
       "effort": "low-medium",
       "days_left": 2.7,
-      "competition": 630,
+      "competition": 632,
       "deadline": "2026-12-13T22:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -101,7 +101,7 @@
     },
     {
       "rank": 7,
-      "fit": 35.78,
+      "fit": 35.13,
       "title": "Create & Earn with Transit: Share Your Trading Experience",
       "url": "https://earn.superteam.fun/listings/create-and-earn-with-transit-share-your-trading-experience",
       "value_usd": 1000.0,
@@ -110,7 +110,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 17.4,
-      "competition": 101,
+      "competition": 103,
       "deadline": "2026-12-28T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -136,13 +136,13 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 9446,
+      "competition": 9452,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 4538,
+      "competition": 4540,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -154,13 +154,13 @@
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 3139,
+      "competition": 3144,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 2910,
+      "competition": 2913,
       "reason": "huge pool, but high visible competition"
     }
   ]

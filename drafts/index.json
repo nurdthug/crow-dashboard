@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 64.72587332564815
+  "days_left": 64.71599096109954
  },
  {
   "file": "drafts/02-build-with-ai-pico-space-program.md",
@@ -37,7 +37,7 @@
   "token": "USDC",
   "fit": 277.78,
   "kind": "build",
-  "days_left": 31.642539992314813
+  "days_left": 31.632657627766203
  },
  {
   "file": "drafts/05-build-station-winter-challenge-race-updates.md",
@@ -47,6 +47,6 @@
   "token": "USDC",
   "fit": 181.82,
   "kind": "build",
-  "days_left": 39.43420665898148
+  "days_left": 39.42432429443287
  }
 ]

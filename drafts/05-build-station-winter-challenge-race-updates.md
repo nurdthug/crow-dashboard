@@ -2,7 +2,7 @@
 
 - Listing: https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates
 - Value: $1,000 USDC
-- Deadline: 39 days left (as of 2026-12-11 06:34 UTC)
+- Deadline: 39 days left (as of 2026-12-11 06:48 UTC)
 - Fit score: 182 — verified sponsor
 - First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
 
