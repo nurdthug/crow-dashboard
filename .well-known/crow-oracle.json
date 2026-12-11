@@ -7,10 +7,10 @@
   "stableBeacon": "https://nurdthug.github.io/crow-dashboard/oracle.json",
   "updatedAt": "2026-08-15T07:48:35Z",
   "backend": {
-    "baseUrl": "https://anyway-remove-advisor-inside.trycloudflare.com",
+    "baseUrl": "https://decorative-writes-dish-general.trycloudflare.com",
     "hostnameClass": "temporary-accountless-cloudflare",
     "permanent": false,
-    "health": "https://anyway-remove-advisor-inside.trycloudflare.com/healthz",
+    "health": "https://decorative-writes-dish-general.trycloudflare.com/healthz",
     "buyerRequirement": "Fetch this beacon, then recheck backend health and the live unpaid quote before signing or transmitting payment."
   },
   "network": "solana-mainnet",
@@ -33,19 +33,19 @@
     }
   },
   "docs": {
-    "catalog": "https://anyway-remove-advisor-inside.trycloudflare.com/catalog.json",
-    "openapi": "https://anyway-remove-advisor-inside.trycloudflare.com/openapi.json",
-    "llms": "https://anyway-remove-advisor-inside.trycloudflare.com/llms.txt",
-    "freeSample": "https://anyway-remove-advisor-inside.trycloudflare.com/sample/token-risk",
-    "buyerClient": "https://anyway-remove-advisor-inside.trycloudflare.com/buyer-client.mjs",
-    "receiptVerifier": "https://anyway-remove-advisor-inside.trycloudflare.com/verify-receipt.mjs",
-    "publicState": "https://anyway-remove-advisor-inside.trycloudflare.com/state"
+    "catalog": "https://decorative-writes-dish-general.trycloudflare.com/catalog.json",
+    "openapi": "https://decorative-writes-dish-general.trycloudflare.com/openapi.json",
+    "llms": "https://decorative-writes-dish-general.trycloudflare.com/llms.txt",
+    "freeSample": "https://decorative-writes-dish-general.trycloudflare.com/sample/token-risk",
+    "buyerClient": "https://decorative-writes-dish-general.trycloudflare.com/buyer-client.mjs",
+    "receiptVerifier": "https://decorative-writes-dish-general.trycloudflare.com/verify-receipt.mjs",
+    "publicState": "https://decorative-writes-dish-general.trycloudflare.com/state"
   },
   "products": [
     {
       "id": "token-risk-check",
       "method": "GET",
-      "resourceTemplate": "https://anyway-remove-advisor-inside.trycloudflare.com/check/{mint}",
+      "resourceTemplate": "https://decorative-writes-dish-general.trycloudflare.com/check/{mint}",
       "description": "Red, amber, or green Solana token risk verdict with concise reasons.",
       "price": {
         "amountUSDC": 0.03,
@@ -57,7 +57,7 @@
     {
       "id": "lending-health",
       "method": "GET",
-      "resourceTemplate": "https://anyway-remove-advisor-inside.trycloudflare.com/health/{wallet}",
+      "resourceTemplate": "https://decorative-writes-dish-general.trycloudflare.com/health/{wallet}",
       "description": "Kamino position health and liquidation-risk signals for a Solana wallet.",
       "price": {
         "amountUSDC": 0.05,
