@@ -7,10 +7,11 @@ import test from "node:test";
 import {
   EXPECTED,
   buildBeacon,
+  parseArgs,
   parseTemporaryBackend,
   probeOracle,
   syncFromUrlFile,
-} from "../scripts/update-oracle-beacon.mjs";
+} from "../scripts/sync-oracle-v1-beacon.mjs";
 
 const BASE_URL = "https://operated-repairs-zope-ricky.trycloudflare.com";
 const TOKEN_RESOURCE = "/check/11111111111111111111111111111111";
@@ -156,6 +157,29 @@ test("sync writes byte-identical primary and well-known beacons", async () => {
     assert.equal(await readFile(output, "utf8"), await readFile(wellKnown, "utf8"));
     const written = JSON.parse(await readFile(output, "utf8"));
     assert.equal(written.version, EXPECTED.version);
+    assert.equal(written.updatedAt, "2026-08-15T15:00:00.000Z");
+
+    const unchanged = await syncFromUrlFile({
+      urlFile, output, wellKnown,
+      fetchImpl: mockFetch(fixture()),
+      now: () => new Date("2026-08-16T15:00:00.000Z"),
+    });
+    assert.equal(unchanged.changed, false);
+    assert.equal(unchanged.beacon.updatedAt, written.updatedAt);
+
+    const newBase = "https://verified-rotated-oracle.trycloudflare.com";
+    await writeFile(urlFile, `${newBase}\n`);
+    const next = fixture();
+    next.catalog.products.forEach(p => { p.resourceTemplate = p.resourceTemplate.replace(BASE_URL, newBase); });
+    const rotated = await syncFromUrlFile({
+      urlFile, output, wellKnown,
+      fetchImpl: mockFetch(next),
+      now: () => new Date("2026-08-17T15:00:00.000Z"),
+    });
+    assert.equal(rotated.changed, true);
+    assert.equal(rotated.beacon.backend.baseUrl, newBase);
+    assert.equal(rotated.beacon.updatedAt, "2026-08-17T15:00:00.000Z");
+    assert.equal(await readFile(output, "utf8"), await readFile(wellKnown, "utf8"));
     assert.equal(written.payment.standardV2, undefined);
   } finally {
     await rm(dir, { recursive: true, force: true });
@@ -186,4 +210,30 @@ test("v1 probe fails closed on version, standardV2, or quote rebinding", async (
     }),
     /token-risk payTo mismatch/,
   );
+});
+
+test("check-only validates quotes without modifying either beacon", async () => {
+  assert.equal(parseArgs([]).checkOnly, false);
+  assert.equal(parseArgs(["--check-only"]).checkOnly, true);
+  const dir = await mkdtemp(path.join(os.tmpdir(), "crow-beacon-check-"));
+  try {
+    const urlFile = path.join(dir, "url");
+    const output = path.join(dir, "oracle.json");
+    const wellKnown = path.join(dir, ".well-known.json");
+    await writeFile(urlFile, `${BASE_URL}\n`);
+    await writeFile(output, "unchanged primary\n");
+    await writeFile(wellKnown, "unchanged mirror\n");
+    const options = { urlFile, output, wellKnown, checkOnly: true };
+    const result = await syncFromUrlFile({ ...options, fetchImpl: mockFetch(fixture()) });
+    assert.equal(result.changed, false);
+    assert.equal(result.beacon.payment.wireVersion, 1);
+    await assert.rejects(
+      syncFromUrlFile({ ...options, fetchImpl: mockFetch(fixture({ tokenQuote: { x402Version: 2 } })) }),
+      /token-risk quote x402Version mismatch/,
+    );
+    assert.equal(await readFile(output, "utf8"), "unchanged primary\n");
+    assert.equal(await readFile(wellKnown, "utf8"), "unchanged mirror\n");
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
 });
