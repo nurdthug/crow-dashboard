@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 06:32 UTC",
+  "generated_at": "2026-12-12 06:46 UTC",
   "reviewed": 17,
   "agent_allowed": 0,
   "recommendations": [
@@ -62,7 +62,7 @@
       "next_step": "Draft script/angle and collect required brand/rule links.",
       "effort": "low-medium",
       "days_left": 1.7,
-      "competition": 739,
+      "competition": 742,
       "deadline": "2026-12-13T22:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -85,7 +85,7 @@
     },
     {
       "rank": 6,
-      "fit": 12.92,
+      "fit": 12.79,
       "title": "Create & Earn with Transit: Share Your Trading Experience",
       "url": "https://earn.superteam.fun/listings/create-and-earn-with-transit-share-your-trading-experience",
       "value_usd": 1000.0,
@@ -94,14 +94,14 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 16.4,
-      "competition": 294,
+      "competition": 297,
       "deadline": "2026-12-28T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
       "rank": 7,
-      "fit": 1.82,
+      "fit": 1.81,
       "title": "Write the Best X Thread or Article About Corium",
       "url": "https://earn.superteam.fun/listings/write-the-best-x-thread-or-article-about-corium",
       "value_usd": 350.0,
@@ -110,7 +110,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 2.7,
-      "competition": 308,
+      "competition": 309,
       "deadline": "2026-12-14T22:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -120,7 +120,7 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 9725,
+      "competition": 9729,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -132,7 +132,7 @@
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 4701,
+      "competition": 4702,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -144,7 +144,7 @@
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 3405,
+      "competition": 3407,
       "reason": "huge pool, but high visible competition"
     }
   ]
