@@ -7,27 +7,27 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 64.71599096109954
+  "days_left": 63.7277745295949
  },
  {
-  "file": "drafts/02-build-with-ai-pico-space-program.md",
-  "title": "Build with AI - PICO Space Program",
-  "url": "https://pico-space-program.devpost.com/",
-  "value_usd": 51000.0,
-  "token": "USD",
-  "fit": 497.25,
-  "kind": "build",
-  "days_left": 60.0
- },
- {
-  "file": "drafts/03-codegeist-2026-build-with-context-ship-with-confidence.md",
+  "file": "drafts/02-codegeist-2026-build-with-context-ship-with-confidence.md",
   "title": "Codegeist 2026: Build with context. Ship with confidence.",
   "url": "https://codegeist2026.devpost.com/",
   "value_usd": 120000.0,
   "token": "USD",
   "fit": 420.0,
   "kind": "build",
-  "days_left": 12.0
+  "days_left": 11.0
+ },
+ {
+  "file": "drafts/03-build-with-ai-pico-space-program.md",
+  "title": "Build with AI - PICO Space Program",
+  "url": "https://pico-space-program.devpost.com/",
+  "value_usd": 51000.0,
+  "token": "USD",
+  "fit": 267.75,
+  "kind": "build",
+  "days_left": 60.0
  },
  {
   "file": "drafts/04-multihopper-build-route-challenge-up-to-50-000-revenue-share.md",
@@ -35,18 +35,18 @@
   "url": "https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
   "value_usd": 5000.0,
   "token": "USDC",
-  "fit": 277.78,
+  "fit": 175.68,
   "kind": "build",
-  "days_left": 31.632657627766203
+  "days_left": 30.644441196261578
  },
  {
-  "file": "drafts/05-build-station-winter-challenge-race-updates.md",
-  "title": "Build Station: Winter Challenge | Race Updates",
-  "url": "https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates",
-  "value_usd": 1000.0,
-  "token": "USDC",
-  "fit": 181.82,
+  "file": "drafts/05-qnx-global-hackathon.md",
+  "title": "QNX Global Hackathon",
+  "url": "https://qnx.devpost.com/",
+  "value_usd": 50000.0,
+  "token": "USD",
+  "fit": 175.0,
   "kind": "build",
-  "days_left": 39.42432429443287
+  "days_left": 4.0
  }
 ]

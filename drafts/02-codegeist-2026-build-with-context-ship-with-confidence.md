@@ -1,10 +1,10 @@
-# Draft pack — Build Station: Winter Challenge | Race Updates
+# Draft pack — Codegeist 2026: Build with context. Ship with confidence.
 
-- Listing: https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates
-- Value: $1,000 USDC
-- Deadline: 39 days left (as of 2026-12-11 06:48 UTC)
-- Fit score: 182 — verified sponsor
-- First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
+- Listing: https://codegeist2026.devpost.com/
+- Value: $120,000 USD
+- Deadline: 11 days left (as of 2026-12-12 06:32 UTC)
+- Fit score: 420 — verified sponsor
+- First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist
 - [ ] Read full rules & eligibility (region, KYC, team size)
