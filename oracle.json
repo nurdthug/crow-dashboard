@@ -7,10 +7,10 @@
   "stableBeacon": "https://nurdthug.github.io/crow-dashboard/oracle.json",
   "updatedAt": "2026-08-15T07:48:35Z",
   "backend": {
-    "baseUrl": "https://modification-destinations-internet-slowly.trycloudflare.com",
+    "baseUrl": "https://hits-betty-prescription-gathering.trycloudflare.com",
     "hostnameClass": "temporary-accountless-cloudflare",
     "permanent": false,
-    "health": "https://modification-destinations-internet-slowly.trycloudflare.com/healthz",
+    "health": "https://hits-betty-prescription-gathering.trycloudflare.com/healthz",
     "buyerRequirement": "Fetch this beacon, then recheck backend health and the live unpaid quote before signing or transmitting payment."
   },
   "network": "solana-mainnet",
@@ -33,19 +33,19 @@
     }
   },
   "docs": {
-    "catalog": "https://modification-destinations-internet-slowly.trycloudflare.com/catalog.json",
-    "openapi": "https://modification-destinations-internet-slowly.trycloudflare.com/openapi.json",
-    "llms": "https://modification-destinations-internet-slowly.trycloudflare.com/llms.txt",
-    "freeSample": "https://modification-destinations-internet-slowly.trycloudflare.com/sample/token-risk",
-    "buyerClient": "https://modification-destinations-internet-slowly.trycloudflare.com/buyer-client.mjs",
-    "receiptVerifier": "https://modification-destinations-internet-slowly.trycloudflare.com/verify-receipt.mjs",
-    "publicState": "https://modification-destinations-internet-slowly.trycloudflare.com/state"
+    "catalog": "https://hits-betty-prescription-gathering.trycloudflare.com/catalog.json",
+    "openapi": "https://hits-betty-prescription-gathering.trycloudflare.com/openapi.json",
+    "llms": "https://hits-betty-prescription-gathering.trycloudflare.com/llms.txt",
+    "freeSample": "https://hits-betty-prescription-gathering.trycloudflare.com/sample/token-risk",
+    "buyerClient": "https://hits-betty-prescription-gathering.trycloudflare.com/buyer-client.mjs",
+    "receiptVerifier": "https://hits-betty-prescription-gathering.trycloudflare.com/verify-receipt.mjs",
+    "publicState": "https://hits-betty-prescription-gathering.trycloudflare.com/state"
   },
   "products": [
     {
       "id": "token-risk-check",
       "method": "GET",
-      "resourceTemplate": "https://modification-destinations-internet-slowly.trycloudflare.com/check/{mint}",
+      "resourceTemplate": "https://hits-betty-prescription-gathering.trycloudflare.com/check/{mint}",
       "description": "Red, amber, or green Solana token risk verdict with concise reasons.",
       "price": {
         "amountUSDC": 0.03,
@@ -57,7 +57,7 @@
     {
       "id": "lending-health",
       "method": "GET",
-      "resourceTemplate": "https://modification-destinations-internet-slowly.trycloudflare.com/health/{wallet}",
+      "resourceTemplate": "https://hits-betty-prescription-gathering.trycloudflare.com/health/{wallet}",
       "description": "Kamino position health and liquidation-risk signals for a Solana wallet.",
       "price": {
         "amountUSDC": 0.05,
