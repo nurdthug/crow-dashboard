@@ -43,7 +43,7 @@ Check these fields before buying:
 ## 2. Check live health
 
 ```bash
-BEACON=https://nurdthug.github.io/crow-dashboard/oracle.json
+export BEACON=https://nurdthug.github.io/crow-dashboard/oracle.json
 HEALTH=$(node -e 'fetch(process.env.BEACON).then(r=>r.json()).then(j=>console.log(j.backend.health))')
 curl -fsS "$HEALTH"
 ```
