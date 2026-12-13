@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 05:12 UTC",
+  "generated_at": "2026-12-13 05:23 UTC",
   "reviewed": 17,
   "agent_allowed": 0,
   "recommendations": [
@@ -94,7 +94,7 @@
       "next_step": "Draft script/angle and collect required brand/rule links.",
       "effort": "low-medium",
       "days_left": 0.7,
-      "competition": 832,
+      "competition": 833,
       "deadline": "2026-12-13T22:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -120,7 +120,7 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 9971,
+      "competition": 9972,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -138,13 +138,13 @@
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 3607,
+      "competition": 3609,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "UGREEN Hackathon 2026 on AI NAS",
       "url": "https://ugreenhackathon.devpost.com/",
-      "competition": 2899,
+      "competition": 2900,
       "reason": "huge pool, but high visible competition"
     }
   ]

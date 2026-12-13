@@ -1,4 +1,4 @@
-# Crow Research Brief — 2026-12-13 05:12 UTC
+# Crow Research Brief — 2026-12-13 05:23 UTC
 
 This is the first triage pass after Scout. It favors realistic wins over giant headline prizes.
 
@@ -16,8 +16,8 @@ This is the first triage pass after Scout. It favors realistic wins over giant h
 
 ## Do Not Chase First
 
-- [Codegeist 2026: Build with context. Ship with confidence.](https://codegeist2026.devpost.com/): huge pool, but competition is already 9,971.
+- [Codegeist 2026: Build with context. Ship with confidence.](https://codegeist2026.devpost.com/): huge pool, but competition is already 9,972.
 - [Build with AI - PICO Space Program](https://pico-space-program.devpost.com/): huge pool, but competition is already 1,060.
 - [QNX Global Hackathon](https://qnx.devpost.com/): huge pool, but competition is already 4,833.
-- [Twilio Voice AI Hackathon](https://twilio.devpost.com/): huge pool, but competition is already 3,607.
-- [UGREEN Hackathon 2026 on AI NAS](https://ugreenhackathon.devpost.com/): huge pool, but competition is already 2,899.
+- [Twilio Voice AI Hackathon](https://twilio.devpost.com/): huge pool, but competition is already 3,609.
+- [UGREEN Hackathon 2026 on AI NAS](https://ugreenhackathon.devpost.com/): huge pool, but competition is already 2,900.

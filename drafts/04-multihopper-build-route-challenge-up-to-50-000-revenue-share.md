@@ -2,7 +2,7 @@
 
 - Listing: https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 - Value: $5,000 USDC
-- Deadline: 30 days left (as of 2026-12-13 05:12 UTC)
+- Deadline: 30 days left (as of 2026-12-13 05:23 UTC)
 - Fit score: 176 — reasonable EV after competition/deadline adjustment
 - First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
 
