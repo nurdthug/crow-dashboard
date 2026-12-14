@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 61.81768000318287
+  "days_left": 61.80681980634259
  },
  {
   "file": "drafts/02-codegeist-2026-build-with-context-ship-with-confidence.md",
@@ -37,7 +37,7 @@
   "token": "USDC",
   "fit": 174.11,
   "kind": "build",
-  "days_left": 28.73434666984954
+  "days_left": 28.723486473009256
  },
  {
   "file": "drafts/05-twilio-voice-ai-hackathon.md",

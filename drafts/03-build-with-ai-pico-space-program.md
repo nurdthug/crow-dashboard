@@ -2,7 +2,7 @@
 
 - Listing: https://pico-space-program.devpost.com/
 - Value: $51,000 USD
-- Deadline: 60 days left (as of 2026-12-14 04:22 UTC)
+- Deadline: 60 days left (as of 2026-12-14 04:38 UTC)
 - Fit score: 268 — reasonable EV after competition/deadline adjustment
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 04:22 UTC",
+  "generated_at": "2026-12-14 04:38 UTC",
   "reviewed": 16,
   "agent_allowed": 0,
   "recommendations": [
@@ -78,7 +78,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 14.5,
-      "competition": 475,
+      "competition": 476,
       "deadline": "2026-12-28T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -104,7 +104,7 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 10288,
+      "competition": 10289,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -116,7 +116,7 @@
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 3817,
+      "competition": 3819,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -128,7 +128,7 @@
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 4962,
+      "competition": 4963,
       "reason": "huge pool, but high visible competition"
     }
   ]
