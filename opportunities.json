@@ -9,8 +9,8 @@
     "value_usd": 120000.0,
     "token": "USD",
     "deadline": null,
-    "days_left": 10.0,
-    "competition": 9972,
+    "days_left": 9.0,
+    "competition": 10288,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Machine Learning/AI",
@@ -30,31 +30,10 @@
     "value_usd": 1000.0,
     "token": "USDG",
     "deadline": "2027-02-13T23:59:59.000Z",
-    "days_left": 62.77539194356482,
+    "days_left": 61.81768000318287,
     "competition": 0,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
-    "score": 1000.0,
-    "is_new": false
-  },
-  {
-    "source": "devpost",
-    "type": "hackathon",
-    "title": "QNX Global Hackathon",
-    "url": "https://qnx.devpost.com/",
-    "sponsor": "QNX",
-    "sponsor_verified": true,
-    "value_usd": 50000.0,
-    "token": "USD",
-    "deadline": null,
-    "days_left": 3.0,
-    "competition": 4833,
-    "agent_access": "HUMAN_ONLY",
-    "themes": [
-      "IoT",
-      "Machine Learning/AI",
-      "Open Ended"
-    ],
     "score": 1000.0,
     "is_new": false
   },
@@ -69,7 +48,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 60.0,
-    "competition": 1060,
+    "competition": 1095,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "AR/VR",
@@ -77,6 +56,27 @@
       "Web"
     ],
     "score": 765.0,
+    "is_new": false
+  },
+  {
+    "source": "devpost",
+    "type": "hackathon",
+    "title": "QNX Global Hackathon",
+    "url": "https://qnx.devpost.com/",
+    "sponsor": "QNX",
+    "sponsor_verified": true,
+    "value_usd": 50000.0,
+    "token": "USD",
+    "deadline": null,
+    "days_left": 1.0,
+    "competition": 4962,
+    "agent_access": "HUMAN_ONLY",
+    "themes": [
+      "IoT",
+      "Machine Learning/AI",
+      "Open Ended"
+    ],
+    "score": 600.0,
     "is_new": false
   },
   {
@@ -90,7 +90,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 30.0,
-    "competition": 3609,
+    "competition": 3817,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Machine Learning/AI",
@@ -98,27 +98,6 @@
       "Voice skills"
     ],
     "score": 600.0,
-    "is_new": false
-  },
-  {
-    "source": "devpost",
-    "type": "hackathon",
-    "title": "UGREEN Hackathon 2026 on AI NAS",
-    "url": "https://ugreenhackathon.devpost.com/",
-    "sponsor": "UGREEN",
-    "sponsor_verified": false,
-    "value_usd": 46000.0,
-    "token": "USD",
-    "deadline": null,
-    "days_left": null,
-    "competition": 2900,
-    "agent_access": "HUMAN_ONLY",
-    "themes": [
-      "Lifehacks",
-      "Machine Learning/AI",
-      "Productivity"
-    ],
-    "score": 552.0,
     "is_new": false
   },
   {
@@ -132,7 +111,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 30.0,
-    "competition": 3129,
+    "competition": 3242,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Databases",
@@ -152,11 +131,11 @@
     "value_usd": 5000.0,
     "token": "USDC",
     "deadline": "2027-01-11T21:59:59.000Z",
-    "days_left": 29.69205861023148,
-    "competition": 103,
+    "days_left": 28.73434666984954,
+    "competition": 104,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
-    "score": 270.27,
+    "score": 267.86,
     "is_new": false
   },
   {
@@ -170,7 +149,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 29.0,
-    "competition": 5575,
+    "competition": 5737,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Machine Learning/AI",
@@ -190,8 +169,8 @@
     "value_usd": 7800.0,
     "token": "USD",
     "deadline": null,
-    "days_left": 8.0,
-    "competition": 2269,
+    "days_left": 7.0,
+    "competition": 2316,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Beginner Friendly",
@@ -211,12 +190,33 @@
     "value_usd": 1000.0,
     "token": "USDC",
     "deadline": "2027-01-19T16:59:59.000Z",
-    "days_left": 37.48372527689815,
-    "competition": 68,
+    "days_left": 36.52601333651621,
+    "competition": 74,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
-    "score": 105.26,
+    "score": 97.56,
     "is_new": false
+  },
+  {
+    "source": "devpost",
+    "type": "hackathon",
+    "title": "SLAY HACKS",
+    "url": "https://slayy-hacks.devpost.com/",
+    "sponsor": "cite & slayy",
+    "sponsor_verified": false,
+    "value_usd": 4500.0,
+    "token": "USD",
+    "deadline": null,
+    "days_left": 12.0,
+    "competition": 1408,
+    "agent_access": "HUMAN_ONLY",
+    "themes": [
+      "Beginner Friendly",
+      "Open Ended",
+      "Machine Learning/AI"
+    ],
+    "score": 67.5,
+    "is_new": true
   },
   {
     "source": "superteam-earn",
@@ -228,28 +228,11 @@
     "value_usd": 500.0,
     "token": "USDC",
     "deadline": "2026-12-24T22:59:59.000Z",
-    "days_left": 11.733725276898147,
+    "days_left": 10.776013336516204,
     "competition": 44,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
     "score": 57.69,
-    "is_new": false
-  },
-  {
-    "source": "superteam-earn",
-    "type": "bounty",
-    "title": "The Raenest Global Bounty - Writing, Video & Animation Bounty",
-    "url": "https://earn.superteam.fun/listings/the-raenest-global-bounty-writing-video-and-animation",
-    "sponsor": "Raenest",
-    "sponsor_verified": false,
-    "value_usd": 13000.0,
-    "token": "USDC",
-    "deadline": "2026-12-13T22:59:59.000Z",
-    "days_left": 0.7337252768981481,
-    "competition": 833,
-    "agent_access": "HUMAN_ONLY",
-    "themes": [],
-    "score": 39.0,
     "is_new": false
   },
   {
@@ -262,8 +245,8 @@
     "value_usd": 1050.0,
     "token": "USD",
     "deadline": null,
-    "days_left": 14.0,
-    "competition": 1439,
+    "days_left": 13.0,
+    "competition": 1480,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Beginner Friendly",
@@ -283,8 +266,8 @@
     "value_usd": 1000.0,
     "token": "USDC",
     "deadline": "2026-12-28T15:59:59.000Z",
-    "days_left": 15.44205861023148,
-    "competition": 392,
+    "days_left": 14.484346669849536,
+    "competition": 475,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
     "score": 15.0,
@@ -300,11 +283,11 @@
     "value_usd": 350.0,
     "token": "USDC",
     "deadline": "2026-12-14T22:59:59.000Z",
-    "days_left": 1.7337252768981481,
-    "competition": 360,
+    "days_left": 0.7760133365162036,
+    "competition": 418,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
-    "score": 3.42,
+    "score": 1.05,
     "is_new": false
   },
   {
@@ -317,11 +300,11 @@
     "value_usd": 250.0,
     "token": "USDC",
     "deadline": "2026-12-14T22:59:59.999Z",
-    "days_left": 1.733736839398148,
-    "competition": 1252,
+    "days_left": 0.7760248990162038,
+    "competition": 1304,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
-    "score": 2.25,
+    "score": 0.75,
     "is_new": false
   }
 ]

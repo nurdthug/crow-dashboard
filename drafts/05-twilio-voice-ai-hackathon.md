@@ -1,9 +1,9 @@
-# Draft pack — QNX Global Hackathon
+# Draft pack — Twilio Voice AI Hackathon
 
-- Listing: https://qnx.devpost.com/
-- Value: $50,000 USD
-- Deadline: 3 days left (as of 2026-12-13 05:23 UTC)
-- Fit score: 175 — verified sponsor
+- Listing: https://twilio.devpost.com/
+- Value: $30,000 USD
+- Deadline: 30 days left (as of 2026-12-14 04:22 UTC)
+- Fit score: 105 — verified sponsor
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist
