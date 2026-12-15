@@ -2,7 +2,7 @@
 
 - Listing: https://codegeist2026.devpost.com/
 - Value: $120,000 USD
-- Deadline: 7 days left (as of 2026-12-15 10:47 UTC)
+- Deadline: 7 days left (as of 2026-12-15 10:59 UTC)
 - Fit score: 420 — verified sponsor
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 

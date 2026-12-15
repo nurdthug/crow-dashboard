@@ -2,7 +2,7 @@
 
 - Listing: https://qnx.devpost.com/
 - Value: $50,000 USD
-- Deadline: no deadline listed (as of 2026-12-15 10:47 UTC)
+- Deadline: no deadline listed (as of 2026-12-15 10:59 UTC)
 - Fit score: 140 — verified sponsor
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 

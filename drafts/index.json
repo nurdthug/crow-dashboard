@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 60.55028984168981
+  "days_left": 60.541933923159725
  },
  {
   "file": "drafts/02-codegeist-2026-build-with-context-ship-with-confidence.md",
@@ -37,7 +37,7 @@
   "token": "USDC",
   "fit": 171.05,
   "kind": "build",
-  "days_left": 27.466956508356482
+  "days_left": 27.45860058982639
  },
  {
   "file": "drafts/05-qnx-global-hackathon.md",

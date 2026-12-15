@@ -1,17 +1,17 @@
-# Crow Scout Digest — 2026-12-15 10:47 UTC
+# Crow Scout Digest — 2026-12-15 10:59 UTC
 
 **14 open opportunities** · 0 new since last run · 0 flagged AGENT_ALLOWED · total face value $307,850
 
 | # | Score | Title | Value | Type | Source | Days left | Competition | Agent? |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2,400 | [Codegeist 2026: Build with context. Ship with confidence.](https://codegeist2026.devpost.com/) | $120,000 USD | hackathon | devpost | 7 | 10667 |  |
+| 1 | 2,400 | [Codegeist 2026: Build with context. Ship with confidence.](https://codegeist2026.devpost.com/) | $120,000 USD | hackathon | devpost | 7 | 10669 |  |
 | 2 | 1,000 | [Superteam UK Internships with Startups](https://earn.superteam.fun/listings/superteam-uk-internships-with-startups) | $1,000 USDG | bounty | superteam-earn | 61 | 0 |  |
-| 3 | 800 | [QNX Global Hackathon](https://qnx.devpost.com/) | $50,000 USD | hackathon | devpost | — | 5261 |  |
-| 4 | 765 | [Build with AI - PICO Space Program](https://pico-space-program.devpost.com/) | $51,000 USD | hackathon | devpost | 60 | 1203 |  |
-| 5 | 600 | [Twilio Voice AI Hackathon](https://twilio.devpost.com/) | $30,000 USD | hackathon | devpost | 30 | 4188 |  |
-| 6 | 500 | [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com/) | $25,000 USD | hackathon | devpost | 28 | 3461 |  |
+| 3 | 800 | [QNX Global Hackathon](https://qnx.devpost.com/) | $50,000 USD | hackathon | devpost | — | 5264 |  |
+| 4 | 765 | [Build with AI - PICO Space Program](https://pico-space-program.devpost.com/) | $51,000 USD | hackathon | devpost | 60 | 1205 |  |
+| 5 | 600 | [Twilio Voice AI Hackathon](https://twilio.devpost.com/) | $30,000 USD | hackathon | devpost | 30 | 4191 |  |
+| 6 | 500 | [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com/) | $25,000 USD | hackathon | devpost | 28 | 3464 |  |
 | 7 | 263 | [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) | $5,000 USDC | bounty | superteam-earn | 27 | 106 |  |
-| 8 | 150 | [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) | $10,000 USD | hackathon | devpost | 27 | 6413 |  |
+| 8 | 150 | [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) | $10,000 USD | hackathon | devpost | 27 | 6416 |  |
 | 9 | 117 | [Arbiter Hacks V1](https://arbiter-hacks-v1.devpost.com/) | $7,800 USD | hackathon | devpost | 6 | 2392 |  |
 | 10 | 86 | [Build Station: Winter Challenge | Race Updates](https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates) | $1,000 USDC | bounty | superteam-earn | 35 | 85 |  |
 | 11 | 68 | [SLAY HACKS](https://slayy-hacks.devpost.com/) | $4,500 USD | hackathon | devpost | 10 | 1442 |  |

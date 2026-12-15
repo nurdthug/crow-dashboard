@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 10:47 UTC",
+  "generated_at": "2026-12-15 10:59 UTC",
   "reviewed": 14,
   "agent_allowed": 0,
   "recommendations": [
@@ -13,7 +13,7 @@
       "why": "verified sponsor, no visible competition yet",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 60.6,
+      "days_left": 60.5,
       "competition": 0,
       "deadline": "2027-02-13T23:59:59.000Z",
       "source": "superteam-earn",
@@ -88,31 +88,31 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 10667,
+      "competition": 10669,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
-      "competition": 1203,
+      "competition": 1205,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/",
-      "competition": 5261,
+      "competition": 5264,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 4188,
+      "competition": 4191,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 3461,
+      "competition": 3464,
       "reason": "huge pool, but high visible competition"
     }
   ]
