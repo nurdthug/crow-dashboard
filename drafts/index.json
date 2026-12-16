@@ -7,10 +7,20 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 60.541933923159725
+  "days_left": 59.7274782997338
  },
  {
-  "file": "drafts/02-codegeist-2026-build-with-context-ship-with-confidence.md",
+  "file": "drafts/02-a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-.md",
+  "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana",
+  "url": "https://earn.superteam.fun/listings/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
+  "value_usd": 800.0,
+  "token": "USDG",
+  "fit": 800.0,
+  "kind": "writing",
+  "days_left": 6.644156528900463
+ },
+ {
+  "file": "drafts/03-codegeist-2026-build-with-context-ship-with-confidence.md",
   "title": "Codegeist 2026: Build with context. Ship with confidence.",
   "url": "https://codegeist2026.devpost.com/",
   "value_usd": 120000.0,
@@ -20,7 +30,7 @@
   "days_left": 7.0
  },
  {
-  "file": "drafts/03-build-with-ai-pico-space-program.md",
+  "file": "drafts/04-build-with-ai-pico-space-program.md",
   "title": "Build with AI - PICO Space Program",
   "url": "https://pico-space-program.devpost.com/",
   "value_usd": 51000.0,
@@ -30,23 +40,13 @@
   "days_left": 60.0
  },
  {
-  "file": "drafts/04-multihopper-build-route-challenge-up-to-50-000-revenue-share.md",
+  "file": "drafts/05-multihopper-build-route-challenge-up-to-50-000-revenue-share.md",
   "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
   "url": "https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
   "value_usd": 5000.0,
   "token": "USDC",
-  "fit": 171.05,
+  "fit": 169.57,
   "kind": "build",
-  "days_left": 27.45860058982639
- },
- {
-  "file": "drafts/05-qnx-global-hackathon.md",
-  "title": "QNX Global Hackathon",
-  "url": "https://qnx.devpost.com/",
-  "value_usd": 50000.0,
-  "token": "USD",
-  "fit": 140.0,
-  "kind": "build",
-  "days_left": null
+  "days_left": 26.644144966400464
  }
 ]

@@ -1,10 +1,10 @@
-# Draft pack — MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share
+# Draft pack — Build with AI - PICO Space Program
 
-- Listing: https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
-- Value: $5,000 USDC
-- Deadline: 27 days left (as of 2026-12-15 10:59 UTC)
-- Fit score: 171 — reasonable EV after competition/deadline adjustment
-- First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
+- Listing: https://pico-space-program.devpost.com/
+- Value: $51,000 USD
+- Deadline: 60 days left (as of 2026-12-16 06:32 UTC)
+- Fit score: 268 — reasonable EV after competition/deadline adjustment
+- First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist
 - [ ] Read full rules & eligibility (region, KYC, team size)
