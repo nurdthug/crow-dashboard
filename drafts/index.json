@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 59.71662400716435
+  "days_left": 59.095635625706024
  },
  {
   "file": "drafts/02-a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-.md",
@@ -15,9 +15,9 @@
   "url": "https://earn.superteam.fun/listings/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
   "value_usd": 800.0,
   "token": "USDG",
-  "fit": 800.0,
+  "fit": 533.33,
   "kind": "writing",
-  "days_left": 6.633302236331018
+  "days_left": 6.012313854872685
  },
  {
   "file": "drafts/03-codegeist-2026-build-with-context-ship-with-confidence.md",
@@ -27,15 +27,15 @@
   "token": "USD",
   "fit": 420.0,
   "kind": "build",
-  "days_left": 7.0
+  "days_left": 6.0
  },
  {
   "file": "drafts/04-build-with-ai-pico-space-program.md",
   "title": "Build with AI - PICO Space Program",
   "url": "https://pico-space-program.devpost.com/",
-  "value_usd": 51000.0,
+  "value_usd": 65000.0,
   "token": "USD",
-  "fit": 267.75,
+  "fit": 341.25,
   "kind": "build",
   "days_left": 60.0
  },
@@ -47,6 +47,6 @@
   "token": "USDC",
   "fit": 169.57,
   "kind": "build",
-  "days_left": 26.633290673831016
+  "days_left": 26.012302292372684
  }
 ]

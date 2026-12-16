@@ -1,9 +1,9 @@
 # Draft pack — Build with AI - PICO Space Program
 
 - Listing: https://pico-space-program.devpost.com/
-- Value: $51,000 USD
-- Deadline: 60 days left (as of 2026-12-16 06:48 UTC)
-- Fit score: 268 — reasonable EV after competition/deadline adjustment
+- Value: $65,000 USD
+- Deadline: 60 days left (as of 2026-12-16 21:42 UTC)
+- Fit score: 341 — reasonable EV after competition/deadline adjustment
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist

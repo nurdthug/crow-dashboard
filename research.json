@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 06:48 UTC",
+  "generated_at": "2026-12-16 21:42 UTC",
   "reviewed": 15,
   "agent_allowed": 0,
   "recommendations": [
@@ -13,7 +13,7 @@
       "why": "verified sponsor, no visible competition yet",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 59.7,
+      "days_left": 59.1,
       "competition": 0,
       "deadline": "2027-02-13T23:59:59.000Z",
       "source": "superteam-earn",
@@ -21,16 +21,16 @@
     },
     {
       "rank": 2,
-      "fit": 800.0,
+      "fit": 533.33,
       "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana",
       "url": "https://earn.superteam.fun/listings/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
       "value_usd": 800.0,
       "token": "USDG",
-      "why": "verified sponsor, no visible competition yet",
+      "why": "verified sponsor, low competition",
       "next_step": "Create research outline and source list; estimate writing time.",
       "effort": "medium",
-      "days_left": 6.6,
-      "competition": 0,
+      "days_left": 6.0,
+      "competition": 4,
       "deadline": "2026-12-22T21:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -45,7 +45,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 26.6,
+      "days_left": 26.0,
       "competition": 107,
       "deadline": "2027-01-11T21:59:59.000Z",
       "source": "superteam-earn",
@@ -61,7 +61,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 8.7,
+      "days_left": 8.1,
       "competition": 48,
       "deadline": "2026-12-24T22:59:59.000Z",
       "source": "superteam-earn",
@@ -69,7 +69,7 @@
     },
     {
       "rank": 5,
-      "fit": 47.7,
+      "fit": 46.43,
       "title": "Build Station: Winter Challenge | Race Updates",
       "url": "https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates",
       "value_usd": 1000.0,
@@ -77,8 +77,8 @@
       "why": "verified sponsor",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 34.4,
-      "competition": 101,
+      "days_left": 33.8,
+      "competition": 104,
       "deadline": "2027-01-19T16:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -93,8 +93,8 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 12.4,
-      "competition": 659,
+      "days_left": 11.8,
+      "competition": 714,
       "deadline": "2026-12-28T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -104,31 +104,31 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 10917,
+      "competition": 11142,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
-      "competition": 1246,
+      "competition": 1299,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 4412,
+      "competition": 4617,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 3573,
+      "competition": 3670,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Open Agentic Web Challenge",
       "url": "https://cognizant-agenticweb.devpost.com/",
-      "competition": 6643,
+      "competition": 6806,
       "reason": "huge pool, but high visible competition"
     }
   ]
