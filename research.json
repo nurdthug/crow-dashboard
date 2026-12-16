@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 21:42 UTC",
+  "generated_at": "2026-12-16 21:56 UTC",
   "reviewed": 15,
   "agent_allowed": 0,
   "recommendations": [
@@ -61,7 +61,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 8.1,
+      "days_left": 8.0,
       "competition": 48,
       "deadline": "2026-12-24T22:59:59.000Z",
       "source": "superteam-earn",
@@ -104,7 +104,7 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 11142,
+      "competition": 11143,
       "reason": "huge pool, but high visible competition"
     },
     {

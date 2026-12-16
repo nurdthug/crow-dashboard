@@ -1,10 +1,10 @@
-# Crow Scout Digest — 2026-12-16 21:42 UTC
+# Crow Scout Digest — 2026-12-16 21:56 UTC
 
 **15 open opportunities** · 0 new since last run · 0 flagged AGENT_ALLOWED · total face value $272,650
 
 | # | Score | Title | Value | Type | Source | Days left | Competition | Agent? |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2,400 | [Codegeist 2026: Build with context. Ship with confidence.](https://codegeist2026.devpost.com/) | $120,000 USD | hackathon | devpost | 6 | 11142 |  |
+| 1 | 2,400 | [Codegeist 2026: Build with context. Ship with confidence.](https://codegeist2026.devpost.com/) | $120,000 USD | hackathon | devpost | 6 | 11143 |  |
 | 2 | 1,000 | [Superteam UK Internships with Startups](https://earn.superteam.fun/listings/superteam-uk-internships-with-startups) | $1,000 USDG | bounty | superteam-earn | 59 | 0 |  |
 | 3 | 975 | [Build with AI - PICO Space Program](https://pico-space-program.devpost.com/) | $65,000 USD | hackathon | devpost | 60 | 1299 |  |
 | 4 | 600 | [Twilio Voice AI Hackathon](https://twilio.devpost.com/) | $30,000 USD | hackathon | devpost | 30 | 4617 |  |
