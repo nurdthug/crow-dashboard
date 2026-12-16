@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 59.7274782997338
+  "days_left": 59.71662400716435
  },
  {
   "file": "drafts/02-a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-.md",
@@ -17,7 +17,7 @@
   "token": "USDG",
   "fit": 800.0,
   "kind": "writing",
-  "days_left": 6.644156528900463
+  "days_left": 6.633302236331018
  },
  {
   "file": "drafts/03-codegeist-2026-build-with-context-ship-with-confidence.md",
@@ -47,6 +47,6 @@
   "token": "USDC",
   "fit": 169.57,
   "kind": "build",
-  "days_left": 26.644144966400464
+  "days_left": 26.633290673831016
  }
 ]

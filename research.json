@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 06:32 UTC",
+  "generated_at": "2026-12-16 06:48 UTC",
   "reviewed": 15,
   "agent_allowed": 0,
   "recommendations": [
@@ -94,7 +94,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 12.4,
-      "competition": 658,
+      "competition": 659,
       "deadline": "2026-12-28T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -104,31 +104,31 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 10910,
+      "competition": 10917,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
-      "competition": 1245,
+      "competition": 1246,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 4411,
+      "competition": 4412,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 3571,
+      "competition": 3573,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Open Agentic Web Challenge",
       "url": "https://cognizant-agenticweb.devpost.com/",
-      "competition": 6641,
+      "competition": 6643,
       "reason": "huge pool, but high visible competition"
     }
   ]
