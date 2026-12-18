@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 57.245321715833335
+  "days_left": 57.23230732196759
  },
  {
   "file": "drafts/02-codegeist-2026-build-with-context-ship-with-confidence.md",
@@ -37,7 +37,7 @@
   "token": "USDG",
   "fit": 320.0,
   "kind": "writing",
-  "days_left": 4.161999945
+  "days_left": 4.14898555113426
  },
  {
   "file": "drafts/05-write-a-twitter-thread-on-meteoramy-lp-strategy.md",
@@ -47,6 +47,6 @@
   "token": "USDC",
   "fit": 216.0,
   "kind": "content",
-  "days_left": 8.9119883825
+  "days_left": 8.898973988634259
  }
 ]

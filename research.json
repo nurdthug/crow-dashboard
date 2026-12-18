@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 18:06 UTC",
+  "generated_at": "2026-12-18 18:25 UTC",
   "reviewed": 17,
   "agent_allowed": 0,
   "recommendations": [
@@ -29,7 +29,7 @@
       "why": "verified sponsor",
       "next_step": "Create research outline and source list; estimate writing time.",
       "effort": "medium",
-      "days_left": 4.2,
+      "days_left": 4.1,
       "competition": 12,
       "deadline": "2026-12-22T21:59:59.999Z",
       "source": "superteam-earn",
@@ -61,7 +61,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 24.2,
+      "days_left": 24.1,
       "competition": 109,
       "deadline": "2027-01-11T21:59:59.000Z",
       "source": "superteam-earn",
@@ -93,7 +93,7 @@
       "why": "verified sponsor",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 32.0,
+      "days_left": 31.9,
       "competition": 116,
       "deadline": "2027-01-19T16:59:59.000Z",
       "source": "superteam-earn",
@@ -101,7 +101,7 @@
     },
     {
       "rank": 7,
-      "fit": 28.26,
+      "fit": 28.06,
       "title": "TokenPocket Holiday Creator Challenge \ud83c\udf81",
       "url": "https://earn.superteam.fun/listings/tokenpocket-holiday-creator-challenge",
       "value_usd": 1000.0,
@@ -110,7 +110,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 16.9,
-      "competition": 130,
+      "competition": 131,
       "deadline": "2027-01-04T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -136,31 +136,31 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 11610,
+      "competition": 11613,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
-      "competition": 1379,
+      "competition": 1381,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 5405,
+      "competition": 5412,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 4127,
+      "competition": 4128,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Open Agentic Web Challenge",
       "url": "https://cognizant-agenticweb.devpost.com/",
-      "competition": 7165,
+      "competition": 7168,
       "reason": "huge pool, but high visible competition"
     }
   ]
