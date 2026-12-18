@@ -4,6 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 
+import { parseArgs } from "../scripts/sync-oracle-v1-beacon.mjs";
 import {
   EXPECTED,
   buildBeacon,
@@ -135,6 +136,36 @@ test("v1-only probe builds deterministic deployed beacon shape", async () => {
   assert.equal(beacon.payment.standardV2, undefined);
   assert.equal(beacon.products.length, 2);
   assert.equal(beacon.docs.buyerClient, `${BASE_URL}/buyer-client.mjs`);
+});
+
+test("--check-only validates live quotes without updating either beacon", async (t) => {
+  const dir = await mkdtemp(path.join(os.tmpdir(), "crow-beacon-check-"));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const options = parseArgs([
+    "--check-only",
+    "--url-file", path.join(dir, "url"),
+    "--output", path.join(dir, "oracle.json"),
+    "--well-known", path.join(dir, "mirror.json"),
+  ]);
+  await writeFile(options.urlFile, `${BASE_URL}\n`);
+  await writeFile(options.output, "{}\n");
+
+  const data = fixture();
+  const check = () => syncFromUrlFile({ ...options, fetchImpl: mockFetch(data) });
+  const result = await check();
+  assert.equal(result.changed, false);
+  assert.equal(result.beacon.backend.baseUrl, BASE_URL);
+  assert.equal(await readFile(options.output, "utf8"), "{}\n");
+  await assert.rejects(readFile(options.wellKnown), { code: "ENOENT" });
+
+  data.healthQuote.accepts[0].maxAmountRequired = "1";
+  await assert.rejects(check(), /lending-health amount mismatch/);
+});
+
+test("CLI rejects malformed options rather than consuming --check-only as a path", () => {
+  assert.throws(() => parseArgs(["--output", "--check-only"]), /invalid command-line option/);
+  assert.throws(() => parseArgs(["--check"]), /invalid command-line option/);
+  assert.throws(() => parseArgs(["--check-only", "--check-only"]), /invalid command-line option/);
 });
 
 test("sync writes byte-identical primary and well-known beacons", async () => {

@@ -39,11 +39,19 @@ export function parseArgs(args) {
     urlFile: "/tmp/crow-oracle-public-url",
     output: path.join(REPO_DIR, "oracle.json"),
     wellKnown: path.join(REPO_DIR, ".well-known", "crow-oracle.json"),
+    checkOnly: false,
   };
+  const paths = { "--url-file": "urlFile", "--output": "output", "--well-known": "wellKnown" };
   for (let index = 0; index < args.length; index += 1) {
-    const key = { "--url-file": "urlFile", "--output": "output", "--well-known": "wellKnown" }[args[index]];
-    if (!key || !args[index + 1]) fail("invalid command-line option");
-    options[key] = path.resolve(args[index + 1]);
+    const arg = args[index];
+    if (arg === "--check-only") {
+      if (options.checkOnly) fail("invalid command-line option");
+      options.checkOnly = true;
+      continue;
+    }
+    const value = args[index + 1];
+    if (!Object.hasOwn(paths, arg) || !value || value.startsWith("--")) fail("invalid command-line option");
+    options[paths[arg]] = path.resolve(value);
     index += 1;
   }
   return options;
@@ -208,6 +216,7 @@ export async function syncFromUrlFile({
   urlFile,
   output,
   wellKnown,
+  checkOnly = false,
   fetchImpl = fetch,
   now = () => new Date(),
 } = {}) {
@@ -221,6 +230,7 @@ export async function syncFromUrlFile({
     // New beacon gets a fresh timestamp.
   }
   const beacon = buildBeacon(probe, { updatedAt });
+  if (checkOnly) return { changed: false, beacon };
   const text = `${JSON.stringify(beacon, null, 2)}\n`;
   const outputChanged = await writeIfChanged(output, text);
   const wellKnownChanged = await writeIfChanged(wellKnown, text);
