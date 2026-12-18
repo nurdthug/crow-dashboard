@@ -7,30 +7,20 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 58.22213647547454
+  "days_left": 57.245321715833335
  },
  {
-  "file": "drafts/02-a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-.md",
-  "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana",
-  "url": "https://earn.superteam.fun/listings/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
-  "value_usd": 800.0,
-  "token": "USDG",
-  "fit": 426.67,
-  "kind": "writing",
-  "days_left": 5.138814704641204
- },
- {
-  "file": "drafts/03-codegeist-2026-build-with-context-ship-with-confidence.md",
+  "file": "drafts/02-codegeist-2026-build-with-context-ship-with-confidence.md",
   "title": "Codegeist 2026: Build with context. Ship with confidence.",
   "url": "https://codegeist2026.devpost.com/",
   "value_usd": 120000.0,
   "token": "USD",
   "fit": 420.0,
   "kind": "build",
-  "days_left": 5.0
+  "days_left": 4.0
  },
  {
-  "file": "drafts/04-build-with-ai-pico-space-program.md",
+  "file": "drafts/03-build-with-ai-pico-space-program.md",
   "title": "Build with AI - PICO Space Program",
   "url": "https://pico-space-program.devpost.com/",
   "value_usd": 65000.0,
@@ -40,6 +30,16 @@
   "days_left": 60.0
  },
  {
+  "file": "drafts/04-a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-.md",
+  "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana",
+  "url": "https://earn.superteam.fun/listings/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
+  "value_usd": 800.0,
+  "token": "USDG",
+  "fit": 320.0,
+  "kind": "writing",
+  "days_left": 4.161999945
+ },
+ {
   "file": "drafts/05-write-a-twitter-thread-on-meteoramy-lp-strategy.md",
   "title": "Write a Twitter thread on MeteoraMY LP Strategy",
   "url": "https://earn.superteam.fun/listings/write-a-twitter-thread-on-meteoramy-lp-strategy",
@@ -47,6 +47,6 @@
   "token": "USDC",
   "fit": 216.0,
   "kind": "content",
-  "days_left": 9.888803142141203
+  "days_left": 8.9119883825
  }
 ]

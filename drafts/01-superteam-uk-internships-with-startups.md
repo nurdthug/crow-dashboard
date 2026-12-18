@@ -2,7 +2,7 @@
 
 - Listing: https://earn.superteam.fun/listings/superteam-uk-internships-with-startups
 - Value: $1,000 USDG
-- Deadline: 58 days left (as of 2026-12-17 18:40 UTC)
+- Deadline: 57 days left (as of 2026-12-18 18:06 UTC)
 - Fit score: 1,000 — verified sponsor, no visible competition yet
 - First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
 

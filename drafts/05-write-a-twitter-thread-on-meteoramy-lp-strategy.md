@@ -2,7 +2,7 @@
 
 - Listing: https://earn.superteam.fun/listings/write-a-twitter-thread-on-meteoramy-lp-strategy
 - Value: $300 USDC
-- Deadline: 10 days left (as of 2026-12-17 18:40 UTC)
+- Deadline: 9 days left (as of 2026-12-18 18:06 UTC)
 - Fit score: 216 — low competition
 - First action: Draft thread outline and verify rules before posting.
 
