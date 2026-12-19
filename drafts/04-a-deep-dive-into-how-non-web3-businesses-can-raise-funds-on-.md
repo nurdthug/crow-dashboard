@@ -2,8 +2,8 @@
 
 - Listing: https://earn.superteam.fun/listings/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana
 - Value: $800 USDG
-- Deadline: 4 days left (as of 2026-12-18 18:25 UTC)
-- Fit score: 320 — verified sponsor
+- Deadline: 3 days left (as of 2026-12-19 17:37 UTC)
+- Fit score: 291 — verified sponsor
 - First action: Create research outline and source list; estimate writing time.
 
 ## Go/no-go checklist
