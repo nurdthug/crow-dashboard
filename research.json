@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 17:37 UTC",
+  "generated_at": "2026-12-19 17:56 UTC",
   "reviewed": 17,
   "agent_allowed": 0,
   "recommendations": [
@@ -101,7 +101,7 @@
     },
     {
       "rank": 7,
-      "fit": 20.0,
+      "fit": 19.9,
       "title": "TokenPocket Holiday Creator Challenge \ud83c\udf81",
       "url": "https://earn.superteam.fun/listings/tokenpocket-holiday-creator-challenge",
       "value_usd": 1000.0,
@@ -110,7 +110,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 15.9,
-      "competition": 187,
+      "competition": 188,
       "deadline": "2027-01-04T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -126,7 +126,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 8.9,
-      "competition": 890,
+      "competition": 892,
       "deadline": "2026-12-28T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -136,7 +136,7 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 11840,
+      "competition": 11847,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -148,13 +148,13 @@
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 5704,
+      "competition": 5707,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 4306,
+      "competition": 4311,
       "reason": "huge pool, but high visible competition"
     },
     {
