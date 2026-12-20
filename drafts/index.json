@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 55.26073280087963
+  "days_left": 55.25183797644676
  },
  {
   "file": "drafts/02-build-with-ai-pico-space-program.md",
@@ -27,7 +27,7 @@
   "token": "USDC",
   "fit": 216.0,
   "kind": "content",
-  "days_left": 6.927399467546296
+  "days_left": 6.918504643113425
  },
  {
   "file": "drafts/04-codegeist-2026-build-with-context-ship-with-confidence.md",
@@ -47,6 +47,6 @@
   "token": "USDC",
   "fit": 163.87,
   "kind": "build",
-  "days_left": 22.177399467546294
+  "days_left": 22.168504643113426
  }
 ]

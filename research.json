@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 17:44 UTC",
+  "generated_at": "2026-12-20 17:57 UTC",
   "reviewed": 17,
   "agent_allowed": 0,
   "recommendations": [
@@ -142,25 +142,25 @@
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 12097,
+      "competition": 12099,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "ForgeHacks December 2026",
       "url": "https://forgehacks-december-2026.devpost.com/",
-      "competition": 1627,
+      "competition": 1630,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 5990,
+      "competition": 5993,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 4514,
+      "competition": 4516,
       "reason": "huge pool, but high visible competition"
     }
   ]
