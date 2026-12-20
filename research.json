@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 17:56 UTC",
+  "generated_at": "2026-12-20 17:44 UTC",
   "reviewed": 17,
   "agent_allowed": 0,
   "recommendations": [
@@ -13,7 +13,7 @@
       "why": "verified sponsor, no visible competition yet",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 56.3,
+      "days_left": 55.3,
       "competition": 0,
       "deadline": "2027-02-13T23:59:59.000Z",
       "source": "superteam-earn",
@@ -21,22 +21,6 @@
     },
     {
       "rank": 2,
-      "fit": 290.91,
-      "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana",
-      "url": "https://earn.superteam.fun/listings/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
-      "value_usd": 800.0,
-      "token": "USDG",
-      "why": "verified sponsor",
-      "next_step": "Create research outline and source list; estimate writing time.",
-      "effort": "medium",
-      "days_left": 3.2,
-      "competition": 14,
-      "deadline": "2026-12-22T21:59:59.999Z",
-      "source": "superteam-earn",
-      "agent_access": "HUMAN_ONLY"
-    },
-    {
-      "rank": 3,
       "fit": 216.0,
       "title": "Write a Twitter thread on MeteoraMY LP Strategy",
       "url": "https://earn.superteam.fun/listings/write-a-twitter-thread-on-meteoramy-lp-strategy",
@@ -45,15 +29,15 @@
       "why": "low competition",
       "next_step": "Draft thread outline and verify rules before posting.",
       "effort": "low-medium",
-      "days_left": 7.9,
+      "days_left": 6.9,
       "competition": 2,
       "deadline": "2026-12-27T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
-      "rank": 4,
-      "fit": 165.26,
+      "rank": 3,
+      "fit": 163.87,
       "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
       "url": "https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
       "value_usd": 5000.0,
@@ -61,9 +45,25 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 23.2,
-      "competition": 110,
+      "days_left": 22.2,
+      "competition": 111,
       "deadline": "2027-01-11T21:59:59.000Z",
+      "source": "superteam-earn",
+      "agent_access": "HUMAN_ONLY"
+    },
+    {
+      "rank": 4,
+      "fit": 96.0,
+      "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana",
+      "url": "https://earn.superteam.fun/listings/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
+      "value_usd": 800.0,
+      "token": "USDG",
+      "why": "verified sponsor, urgent",
+      "next_step": "Create research outline and source list; estimate writing time.",
+      "effort": "medium",
+      "days_left": 2.2,
+      "competition": 20,
+      "deadline": "2026-12-22T21:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
@@ -77,7 +77,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 5.2,
+      "days_left": 4.2,
       "competition": 50,
       "deadline": "2026-12-24T22:59:59.000Z",
       "source": "superteam-earn",
@@ -85,7 +85,7 @@
     },
     {
       "rank": 6,
-      "fit": 40.31,
+      "fit": 37.14,
       "title": "Build Station: Winter Challenge | Race Updates",
       "url": "https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates",
       "value_usd": 1000.0,
@@ -93,15 +93,15 @@
       "why": "verified sponsor",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 31.0,
-      "competition": 121,
+      "days_left": 30.0,
+      "competition": 132,
       "deadline": "2027-01-19T16:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
       "rank": 7,
-      "fit": 19.9,
+      "fit": 14.5,
       "title": "TokenPocket Holiday Creator Challenge \ud83c\udf81",
       "url": "https://earn.superteam.fun/listings/tokenpocket-holiday-creator-challenge",
       "value_usd": 1000.0,
@@ -109,8 +109,8 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 15.9,
-      "competition": 188,
+      "days_left": 14.9,
+      "competition": 261,
       "deadline": "2027-01-04T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -125,8 +125,8 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 8.9,
-      "competition": 892,
+      "days_left": 7.9,
+      "competition": 970,
       "deadline": "2026-12-28T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -134,33 +134,33 @@
   ],
   "avoid_first": [
     {
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
-      "url": "https://codegeist2026.devpost.com/",
-      "competition": 11847,
+      "title": "Build with AI - PICO Space Program",
+      "url": "https://pico-space-program.devpost.com/",
+      "competition": 1460,
       "reason": "huge pool, but high visible competition"
     },
     {
-      "title": "Build with AI - PICO Space Program",
-      "url": "https://pico-space-program.devpost.com/",
-      "competition": 1430,
+      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "url": "https://codegeist2026.devpost.com/",
+      "competition": 12097,
+      "reason": "huge pool, but high visible competition"
+    },
+    {
+      "title": "ForgeHacks December 2026",
+      "url": "https://forgehacks-december-2026.devpost.com/",
+      "competition": 1627,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 5707,
+      "competition": 5990,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 4311,
-      "reason": "huge pool, but high visible competition"
-    },
-    {
-      "title": "Open Agentic Web Challenge",
-      "url": "https://cognizant-agenticweb.devpost.com/",
-      "competition": 7339,
+      "competition": 4514,
       "reason": "huge pool, but high visible competition"
     }
   ]
