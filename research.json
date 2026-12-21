@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 21:39 UTC",
+  "generated_at": "2026-12-21 21:51 UTC",
   "reviewed": 17,
   "agent_allowed": 0,
   "recommendations": [
@@ -53,7 +53,7 @@
     },
     {
       "rank": 4,
-      "fit": 74.67,
+      "fit": 72.65,
       "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana",
       "url": "https://earn.superteam.fun/listings/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
       "value_usd": 800.0,
@@ -62,7 +62,7 @@
       "next_step": "Create research outline and source list; estimate writing time.",
       "effort": "medium",
       "days_left": 1.0,
-      "competition": 28,
+      "competition": 29,
       "deadline": "2026-12-22T21:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -77,7 +77,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 3.1,
+      "days_left": 3.0,
       "competition": 52,
       "deadline": "2026-12-24T22:59:59.000Z",
       "source": "superteam-earn",
@@ -120,13 +120,13 @@
     {
       "title": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
-      "competition": 1588,
+      "competition": 1590,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/",
-      "competition": 12487,
+      "competition": 12490,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -138,13 +138,13 @@
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 6395,
+      "competition": 6398,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 4821,
+      "competition": 4823,
       "reason": "huge pool, but high visible competition"
     }
   ]
