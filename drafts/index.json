@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 55.25183797644676
+  "days_left": 54.097492392696765
  },
  {
   "file": "drafts/02-build-with-ai-pico-space-program.md",
@@ -20,33 +20,33 @@
   "days_left": 30.0
  },
  {
-  "file": "drafts/03-write-a-twitter-thread-on-meteoramy-lp-strategy.md",
+  "file": "drafts/03-codegeist-2026-build-with-context-ship-with-confidence.md",
+  "title": "Codegeist 2026: Build with context. Ship with confidence.",
+  "url": "https://codegeist2026.devpost.com/",
+  "value_usd": 120000.0,
+  "token": "USD",
+  "fit": 336.0,
+  "kind": "build",
+  "days_left": null
+ },
+ {
+  "file": "drafts/04-write-a-twitter-thread-on-meteoramy-lp-strategy.md",
   "title": "Write a Twitter thread on MeteoraMY LP Strategy",
   "url": "https://earn.superteam.fun/listings/write-a-twitter-thread-on-meteoramy-lp-strategy",
   "value_usd": 300.0,
   "token": "USDC",
   "fit": 216.0,
   "kind": "content",
-  "days_left": 6.918504643113425
+  "days_left": 5.764159059363426
  },
  {
-  "file": "drafts/04-codegeist-2026-build-with-context-ship-with-confidence.md",
-  "title": "Codegeist 2026: Build with context. Ship with confidence.",
-  "url": "https://codegeist2026.devpost.com/",
-  "value_usd": 120000.0,
+  "file": "drafts/05-forgehacks-december-2026.md",
+  "title": "ForgeHacks December 2026",
+  "url": "https://forgehacks-december-2026.devpost.com/",
+  "value_usd": 33001.0,
   "token": "USD",
-  "fit": 176.4,
+  "fit": 173.25,
   "kind": "build",
-  "days_left": 2.0
- },
- {
-  "file": "drafts/05-multihopper-build-route-challenge-up-to-50-000-revenue-share.md",
-  "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
-  "url": "https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
-  "value_usd": 5000.0,
-  "token": "USDC",
-  "fit": 163.87,
-  "kind": "build",
-  "days_left": 22.168504643113426
+  "days_left": 6.0
  }
 ]
