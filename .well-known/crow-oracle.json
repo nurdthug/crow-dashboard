@@ -7,10 +7,10 @@
   "stableBeacon": "https://nurdthug.github.io/crow-dashboard/oracle.json",
   "updatedAt": "2026-08-15T07:48:35Z",
   "backend": {
-    "baseUrl": "https://adequate-sets-exam-went.trycloudflare.com",
+    "baseUrl": "https://glasses-vitamins-like-deck.trycloudflare.com",
     "hostnameClass": "temporary-accountless-cloudflare",
     "permanent": false,
-    "health": "https://adequate-sets-exam-went.trycloudflare.com/healthz",
+    "health": "https://glasses-vitamins-like-deck.trycloudflare.com/healthz",
     "buyerRequirement": "Fetch this beacon, then recheck backend health and the live unpaid quote before signing or transmitting payment."
   },
   "network": "solana-mainnet",
@@ -33,19 +33,19 @@
     }
   },
   "docs": {
-    "catalog": "https://adequate-sets-exam-went.trycloudflare.com/catalog.json",
-    "openapi": "https://adequate-sets-exam-went.trycloudflare.com/openapi.json",
-    "llms": "https://adequate-sets-exam-went.trycloudflare.com/llms.txt",
-    "freeSample": "https://adequate-sets-exam-went.trycloudflare.com/sample/token-risk",
-    "buyerClient": "https://adequate-sets-exam-went.trycloudflare.com/buyer-client.mjs",
-    "receiptVerifier": "https://adequate-sets-exam-went.trycloudflare.com/verify-receipt.mjs",
-    "publicState": "https://adequate-sets-exam-went.trycloudflare.com/state"
+    "catalog": "https://glasses-vitamins-like-deck.trycloudflare.com/catalog.json",
+    "openapi": "https://glasses-vitamins-like-deck.trycloudflare.com/openapi.json",
+    "llms": "https://glasses-vitamins-like-deck.trycloudflare.com/llms.txt",
+    "freeSample": "https://glasses-vitamins-like-deck.trycloudflare.com/sample/token-risk",
+    "buyerClient": "https://glasses-vitamins-like-deck.trycloudflare.com/buyer-client.mjs",
+    "receiptVerifier": "https://glasses-vitamins-like-deck.trycloudflare.com/verify-receipt.mjs",
+    "publicState": "https://glasses-vitamins-like-deck.trycloudflare.com/state"
   },
   "products": [
     {
       "id": "token-risk-check",
       "method": "GET",
-      "resourceTemplate": "https://adequate-sets-exam-went.trycloudflare.com/check/{mint}",
+      "resourceTemplate": "https://glasses-vitamins-like-deck.trycloudflare.com/check/{mint}",
       "description": "Red, amber, or green Solana token risk verdict with concise reasons.",
       "price": {
         "amountUSDC": 0.03,
@@ -57,7 +57,7 @@
     {
       "id": "lending-health",
       "method": "GET",
-      "resourceTemplate": "https://adequate-sets-exam-went.trycloudflare.com/health/{wallet}",
+      "resourceTemplate": "https://glasses-vitamins-like-deck.trycloudflare.com/health/{wallet}",
       "description": "Kamino position health and liquidation-risk signals for a Solana wallet.",
       "price": {
         "amountUSDC": 0.05,
