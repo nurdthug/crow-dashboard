@@ -7,15 +7,15 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 54.089156940717594
+  "days_left": 53.170524176157414
  },
  {
   "file": "drafts/02-build-with-ai-pico-space-program.md",
   "title": "Build with AI - PICO Space Program",
   "url": "https://pico-space-program.devpost.com/",
-  "value_usd": 65000.0,
+  "value_usd": 66000.0,
   "token": "USD",
-  "fit": 341.25,
+  "fit": 346.5,
   "kind": "build",
   "days_left": 30.0
  },
@@ -37,7 +37,7 @@
   "token": "USDC",
   "fit": 216.0,
   "kind": "content",
-  "days_left": 5.75582360738426
+  "days_left": 4.837190842824074
  },
  {
   "file": "drafts/05-forgehacks-december-2026.md",
@@ -47,6 +47,6 @@
   "token": "USD",
   "fit": 173.25,
   "kind": "build",
-  "days_left": 6.0
+  "days_left": 5.0
  }
 ]

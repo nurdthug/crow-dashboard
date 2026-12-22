@@ -2,7 +2,7 @@
 
 - Listing: https://forgehacks-december-2026.devpost.com/
 - Value: $33,001 USD
-- Deadline: 6 days left (as of 2026-12-21 21:51 UTC)
+- Deadline: 5 days left (as of 2026-12-22 19:54 UTC)
 - Fit score: 173 — reasonable EV after competition/deadline adjustment
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
