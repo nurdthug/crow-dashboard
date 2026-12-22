@@ -1,9 +1,9 @@
-# Draft pack — Build with AI - PICO Space Program
+# Draft pack — Nebius AI Builder Hackathon
 
-- Listing: https://pico-space-program.devpost.com/
-- Value: $66,000 USD
-- Deadline: 30 days left (as of 2026-12-22 19:54 UTC)
-- Fit score: 346 — reasonable EV after competition/deadline adjustment
+- Listing: https://nebiusaibuilderhackathon.devpost.com/
+- Value: $50,000 USD
+- Deadline: 90 days left (as of 2026-12-22 20:02 UTC)
+- Fit score: 650 — verified sponsor
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist

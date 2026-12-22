@@ -1,9 +1,9 @@
-# Draft pack — Codegeist 2026: Build with context. Ship with confidence.
+# Draft pack — Build with AI - PICO Space Program
 
-- Listing: https://codegeist2026.devpost.com/
-- Value: $120,000 USD
-- Deadline: no deadline listed (as of 2026-12-22 19:54 UTC)
-- Fit score: 336 — verified sponsor
+- Listing: https://pico-space-program.devpost.com/
+- Value: $66,000 USD
+- Deadline: 30 days left (as of 2026-12-22 20:02 UTC)
+- Fit score: 346 — reasonable EV after competition/deadline adjustment
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist

@@ -7,10 +7,20 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 53.170524176157414
+  "days_left": 53.16500229003473
  },
  {
-  "file": "drafts/02-build-with-ai-pico-space-program.md",
+  "file": "drafts/02-nebius-ai-builder-hackathon.md",
+  "title": "Nebius AI Builder Hackathon",
+  "url": "https://nebiusaibuilderhackathon.devpost.com/",
+  "value_usd": 50000.0,
+  "token": "USD",
+  "fit": 650.0,
+  "kind": "build",
+  "days_left": 90.0
+ },
+ {
+  "file": "drafts/03-build-with-ai-pico-space-program.md",
   "title": "Build with AI - PICO Space Program",
   "url": "https://pico-space-program.devpost.com/",
   "value_usd": 66000.0,
@@ -20,16 +30,6 @@
   "days_left": 30.0
  },
  {
-  "file": "drafts/03-codegeist-2026-build-with-context-ship-with-confidence.md",
-  "title": "Codegeist 2026: Build with context. Ship with confidence.",
-  "url": "https://codegeist2026.devpost.com/",
-  "value_usd": 120000.0,
-  "token": "USD",
-  "fit": 336.0,
-  "kind": "build",
-  "days_left": null
- },
- {
   "file": "drafts/04-write-a-twitter-thread-on-meteoramy-lp-strategy.md",
   "title": "Write a Twitter thread on MeteoraMY LP Strategy",
   "url": "https://earn.superteam.fun/listings/write-a-twitter-thread-on-meteoramy-lp-strategy",
@@ -37,7 +37,7 @@
   "token": "USDC",
   "fit": 216.0,
   "kind": "content",
-  "days_left": 4.837190842824074
+  "days_left": 4.831668956701389
  },
  {
   "file": "drafts/05-forgehacks-december-2026.md",
