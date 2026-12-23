@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 52.18407906469907
+  "days_left": 52.17855729443287
  },
  {
   "file": "drafts/02-nebius-ai-builder-hackathon.md",
@@ -37,7 +37,7 @@
   "token": "USDC",
   "fit": 216.0,
   "kind": "content",
-  "days_left": 3.8507457313657403
+  "days_left": 3.845223961099537
  },
  {
   "file": "drafts/05-multihopper-build-route-challenge-up-to-50-000-revenue-share.md",
@@ -47,6 +47,6 @@
   "token": "USDC",
   "fit": 156.0,
   "kind": "build",
-  "days_left": 19.10074573136574
+  "days_left": 19.09522396109954
  }
 ]
