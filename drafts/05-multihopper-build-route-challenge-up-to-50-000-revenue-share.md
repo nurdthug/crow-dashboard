@@ -1,10 +1,10 @@
-# Draft pack — ForgeHacks December 2026
+# Draft pack — MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share
 
-- Listing: https://forgehacks-december-2026.devpost.com/
-- Value: $33,001 USD
-- Deadline: 5 days left (as of 2026-12-22 20:02 UTC)
-- Fit score: 173 — reasonable EV after competition/deadline adjustment
-- First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
+- Listing: https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
+- Value: $5,000 USDC
+- Deadline: 19 days left (as of 2026-12-23 19:34 UTC)
+- Fit score: 156 — reasonable EV after competition/deadline adjustment
+- First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
 
 ## Go/no-go checklist
 - [ ] Read full rules & eligibility (region, KYC, team size)

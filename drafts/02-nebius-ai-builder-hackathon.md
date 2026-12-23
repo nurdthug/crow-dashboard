@@ -2,8 +2,8 @@
 
 - Listing: https://nebiusaibuilderhackathon.devpost.com/
 - Value: $50,000 USD
-- Deadline: 90 days left (as of 2026-12-22 20:02 UTC)
-- Fit score: 650 — verified sponsor
+- Deadline: 90 days left (as of 2026-12-23 19:34 UTC)
+- Fit score: 350 — verified sponsor
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
 ## Go/no-go checklist
