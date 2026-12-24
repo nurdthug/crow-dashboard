@@ -7,10 +7,10 @@
   "stableBeacon": "https://nurdthug.github.io/crow-dashboard/oracle.json",
   "updatedAt": "2026-08-15T07:48:35Z",
   "backend": {
-    "baseUrl": "https://temperatures-postposted-imported-sensor.trycloudflare.com",
+    "baseUrl": "https://knife-offset-kidney-stake.trycloudflare.com",
     "hostnameClass": "temporary-accountless-cloudflare",
     "permanent": false,
-    "health": "https://temperatures-postposted-imported-sensor.trycloudflare.com/healthz",
+    "health": "https://knife-offset-kidney-stake.trycloudflare.com/healthz",
     "buyerRequirement": "Fetch this beacon, then recheck backend health and the live unpaid quote before signing or transmitting payment."
   },
   "network": "solana-mainnet",
@@ -33,19 +33,19 @@
     }
   },
   "docs": {
-    "catalog": "https://temperatures-postposted-imported-sensor.trycloudflare.com/catalog.json",
-    "openapi": "https://temperatures-postposted-imported-sensor.trycloudflare.com/openapi.json",
-    "llms": "https://temperatures-postposted-imported-sensor.trycloudflare.com/llms.txt",
-    "freeSample": "https://temperatures-postposted-imported-sensor.trycloudflare.com/sample/token-risk",
-    "buyerClient": "https://temperatures-postposted-imported-sensor.trycloudflare.com/buyer-client.mjs",
-    "receiptVerifier": "https://temperatures-postposted-imported-sensor.trycloudflare.com/verify-receipt.mjs",
-    "publicState": "https://temperatures-postposted-imported-sensor.trycloudflare.com/state"
+    "catalog": "https://knife-offset-kidney-stake.trycloudflare.com/catalog.json",
+    "openapi": "https://knife-offset-kidney-stake.trycloudflare.com/openapi.json",
+    "llms": "https://knife-offset-kidney-stake.trycloudflare.com/llms.txt",
+    "freeSample": "https://knife-offset-kidney-stake.trycloudflare.com/sample/token-risk",
+    "buyerClient": "https://knife-offset-kidney-stake.trycloudflare.com/buyer-client.mjs",
+    "receiptVerifier": "https://knife-offset-kidney-stake.trycloudflare.com/verify-receipt.mjs",
+    "publicState": "https://knife-offset-kidney-stake.trycloudflare.com/state"
   },
   "products": [
     {
       "id": "token-risk-check",
       "method": "GET",
-      "resourceTemplate": "https://temperatures-postposted-imported-sensor.trycloudflare.com/check/{mint}",
+      "resourceTemplate": "https://knife-offset-kidney-stake.trycloudflare.com/check/{mint}",
       "description": "Red, amber, or green Solana token risk verdict with concise reasons.",
       "price": {
         "amountUSDC": 0.03,
@@ -57,7 +57,7 @@
     {
       "id": "lending-health",
       "method": "GET",
-      "resourceTemplate": "https://temperatures-postposted-imported-sensor.trycloudflare.com/health/{wallet}",
+      "resourceTemplate": "https://knife-offset-kidney-stake.trycloudflare.com/health/{wallet}",
       "description": "Kamino position health and liquidation-risk signals for a Solana wallet.",
       "price": {
         "amountUSDC": 0.05,
