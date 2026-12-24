@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 51.18711120052083
+  "days_left": 51.17969145209491
  },
  {
   "file": "drafts/02-ai-in-action-share-your-workflows-strategies-setups.md",
@@ -17,7 +17,7 @@
   "token": "USDG",
   "fit": 545.45,
   "kind": "generic",
-  "days_left": 7.1037894296875
+  "days_left": 7.0963696812615735
  },
  {
   "file": "drafts/03-nebius-ai-builder-hackathon.md",
@@ -35,7 +35,7 @@
   "url": "https://pico-space-program.devpost.com/",
   "value_usd": 66000.0,
   "token": "USD",
-  "fit": 346.5,
+  "fit": 173.25,
   "kind": "build",
   "days_left": 30.0
  },
@@ -47,6 +47,6 @@
   "token": "USDC",
   "fit": 153.54,
   "kind": "build",
-  "days_left": 18.1037778671875
+  "days_left": 18.096358118761575
  }
 ]

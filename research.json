@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 19:30 UTC",
+  "generated_at": "2026-12-24 19:41 UTC",
   "reviewed": 17,
   "agent_allowed": 0,
   "recommendations": [
@@ -61,7 +61,7 @@
       "why": "low competition, urgent",
       "next_step": "Draft thread outline and verify rules before posting.",
       "effort": "low-medium",
-      "days_left": 2.9,
+      "days_left": 2.8,
       "competition": 3,
       "deadline": "2026-12-27T15:59:59.000Z",
       "source": "superteam-earn",
@@ -93,7 +93,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 10.9,
+      "days_left": 10.8,
       "competition": 553,
       "deadline": "2027-01-04T15:59:59.000Z",
       "source": "superteam-earn",
@@ -120,31 +120,31 @@
     {
       "title": "Nebius AI Builder Hackathon",
       "url": "https://nebiusaibuilderhackathon.devpost.com/",
-      "competition": 1808,
+      "competition": 1815,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
-      "competition": 2000,
+      "competition": 2002,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 7860,
+      "competition": 7861,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 5665,
+      "competition": 5666,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "ForgeHacks December 2026",
       "url": "https://forgehacks-december-2026.devpost.com/",
-      "competition": 2281,
+      "competition": 2283,
       "reason": "huge pool, but high visible competition"
     }
   ]
