@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 19:18 UTC",
+  "generated_at": "2026-12-25 19:28 UTC",
   "reviewed": 16,
   "agent_allowed": 0,
   "recommendations": [
@@ -104,7 +104,7 @@
     {
       "title": "Nebius AI Builder Hackathon",
       "url": "https://nebiusaibuilderhackathon.devpost.com/",
-      "competition": 2306,
+      "competition": 2308,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -116,19 +116,19 @@
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 8226,
+      "competition": 8228,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 5872,
+      "competition": 5873,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "ForgeHacks December 2026",
       "url": "https://forgehacks-december-2026.devpost.com/",
-      "competition": 2396,
+      "competition": 2398,
       "reason": "huge pool, but high visible competition"
     }
   ]
