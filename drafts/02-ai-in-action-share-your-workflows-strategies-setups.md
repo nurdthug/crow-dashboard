@@ -2,8 +2,8 @@
 
 - Listing: https://earn.superteam.fun/listings/ai-in-action-share-your-workflows-strategies-and-setups
 - Value: $750 USDG
-- Deadline: 7 days left (as of 2026-12-24 19:41 UTC)
-- Fit score: 545 — verified sponsor, low competition
+- Deadline: 6 days left (as of 2026-12-25 19:18 UTC)
+- Fit score: 353 — verified sponsor, low competition
 - First action: Open listing, capture rules/deadline/payout terms, and decide go/no-go.
 
 ## Go/no-go checklist
