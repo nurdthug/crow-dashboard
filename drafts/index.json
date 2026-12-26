@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 49.246913045057866
+  "days_left": 49.231331736678236
  },
  {
   "file": "drafts/02-ai-in-action-share-your-workflows-strategies-setups.md",
@@ -17,7 +17,7 @@
   "token": "USDG",
   "fit": 285.71,
   "kind": "generic",
-  "days_left": 5.163591274224537
+  "days_left": 5.148009965844907
  },
  {
   "file": "drafts/03-nebius-ai-builder-hackathon.md",
@@ -47,6 +47,6 @@
   "token": "USDC",
   "fit": 150.0,
   "kind": "build",
-  "days_left": 16.163579711724537
+  "days_left": 16.147998403344907
  }
 ]

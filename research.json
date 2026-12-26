@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 18:04 UTC",
+  "generated_at": "2026-12-26 18:26 UTC",
   "reviewed": 16,
   "agent_allowed": 0,
   "recommendations": [
@@ -29,7 +29,7 @@
       "why": "verified sponsor",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 5.2,
+      "days_left": 5.1,
       "competition": 13,
       "deadline": "2026-12-31T21:59:59.999Z",
       "source": "superteam-earn",
@@ -45,7 +45,7 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 16.2,
+      "days_left": 16.1,
       "competition": 122,
       "deadline": "2027-01-11T21:59:59.000Z",
       "source": "superteam-earn",
@@ -61,7 +61,7 @@
       "why": "verified sponsor",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 24.0,
+      "days_left": 23.9,
       "competition": 195,
       "deadline": "2027-01-19T16:59:59.000Z",
       "source": "superteam-earn",
@@ -78,7 +78,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 8.9,
-      "competition": 681,
+      "competition": 683,
       "deadline": "2027-01-04T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -104,7 +104,7 @@
     {
       "title": "Nebius AI Builder Hackathon",
       "url": "https://nebiusaibuilderhackathon.devpost.com/",
-      "competition": 2515,
+      "competition": 2522,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -116,13 +116,13 @@
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 8535,
+      "competition": 8540,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 6043,
+      "competition": 6049,
       "reason": "huge pool, but high visible competition"
     },
     {
