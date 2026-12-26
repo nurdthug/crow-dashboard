@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 50.18864188946759
+  "days_left": 49.246913045057866
  },
  {
   "file": "drafts/02-ai-in-action-share-your-workflows-strategies-setups.md",
@@ -15,9 +15,9 @@
   "url": "https://earn.superteam.fun/listings/ai-in-action-share-your-workflows-strategies-and-setups",
   "value_usd": 750.0,
   "token": "USDG",
-  "fit": 352.94,
+  "fit": 285.71,
   "kind": "generic",
-  "days_left": 6.105320118634259
+  "days_left": 5.163591274224537
  },
  {
   "file": "drafts/03-nebius-ai-builder-hackathon.md",
@@ -45,8 +45,8 @@
   "url": "https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
   "value_usd": 5000.0,
   "token": "USDC",
-  "fit": 151.16,
+  "fit": 150.0,
   "kind": "build",
-  "days_left": 17.10530855613426
+  "days_left": 16.163579711724537
  }
 ]
