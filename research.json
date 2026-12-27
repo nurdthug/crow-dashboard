@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 18:28 UTC",
+  "generated_at": "2026-12-27 18:36 UTC",
   "reviewed": 15,
   "agent_allowed": 0,
   "recommendations": [
@@ -100,7 +100,7 @@
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 8842,
+      "competition": 8845,
       "reason": "huge pool, but high visible competition"
     },
     {
