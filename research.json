@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 23:21 UTC",
+  "generated_at": "2026-12-28 23:31 UTC",
   "reviewed": 14,
   "agent_allowed": 0,
   "recommendations": [
@@ -78,7 +78,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 6.7,
-      "competition": 878,
+      "competition": 879,
       "deadline": "2027-01-04T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -94,13 +94,13 @@
     {
       "title": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
-      "competition": 2278,
+      "competition": 2279,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 9222,
+      "competition": 9223,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -112,7 +112,7 @@
     {
       "title": "Zyrelyx Global AI Hackathon",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "competition": 1637,
+      "competition": 1638,
       "reason": "huge pool, but high visible competition"
     }
   ]
