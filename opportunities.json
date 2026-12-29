@@ -9,7 +9,7 @@
     "value_usd": 1000.0,
     "token": "USDG",
     "deadline": "2027-02-13T23:59:59.000Z",
-    "days_left": 47.019528853287035,
+    "days_left": 46.134566701018514,
     "competition": 0,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
@@ -27,7 +27,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 60.0,
-    "competition": 2963,
+    "competition": 3133,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Machine Learning/AI",
@@ -48,7 +48,7 @@
     "token": "USD",
     "deadline": null,
     "days_left": 30.0,
-    "competition": 2279,
+    "competition": 2345,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "AR/VR",
@@ -68,8 +68,8 @@
     "value_usd": 30000.0,
     "token": "USD",
     "deadline": null,
-    "days_left": 28.0,
-    "competition": 9223,
+    "days_left": 27.0,
+    "competition": 9547,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Machine Learning/AI",
@@ -89,8 +89,8 @@
     "value_usd": 25000.0,
     "token": "USD",
     "deadline": null,
-    "days_left": 15.0,
-    "competition": 6640,
+    "days_left": 14.0,
+    "competition": 6974,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Databases",
@@ -98,27 +98,6 @@
       "Machine Learning/AI"
     ],
     "score": 500.0,
-    "is_new": false
-  },
-  {
-    "source": "devpost",
-    "type": "hackathon",
-    "title": "Zyrelyx Global AI Hackathon",
-    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-    "sponsor": "Zyrelyx",
-    "sponsor_verified": false,
-    "value_usd": 15000.0,
-    "token": "USD",
-    "deadline": null,
-    "days_left": 3.0,
-    "competition": 1638,
-    "agent_access": "HUMAN_ONLY",
-    "themes": [
-      "Machine Learning/AI",
-      "Open Ended",
-      "Web"
-    ],
-    "score": 225.0,
     "is_new": false
   },
   {
@@ -131,11 +110,11 @@
     "value_usd": 5000.0,
     "token": "USDC",
     "deadline": "2027-01-11T21:59:59.000Z",
-    "days_left": 13.936195519953703,
-    "competition": 127,
+    "days_left": 13.051233367685185,
+    "competition": 128,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
-    "score": 222.22,
+    "score": 220.59,
     "is_new": false
   },
   {
@@ -148,8 +127,8 @@
     "value_usd": 10000.0,
     "token": "USD",
     "deadline": null,
-    "days_left": 14.0,
-    "competition": 10279,
+    "days_left": 13.0,
+    "competition": 10635,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Machine Learning/AI",
@@ -157,6 +136,27 @@
       "Social Good"
     ],
     "score": 150.0,
+    "is_new": false
+  },
+  {
+    "source": "devpost",
+    "type": "hackathon",
+    "title": "Zyrelyx Global AI Hackathon",
+    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+    "sponsor": "Zyrelyx",
+    "sponsor_verified": false,
+    "value_usd": 15000.0,
+    "token": "USD",
+    "deadline": null,
+    "days_left": 2.0,
+    "competition": 1732,
+    "agent_access": "HUMAN_ONLY",
+    "themes": [
+      "Machine Learning/AI",
+      "Open Ended",
+      "Web"
+    ],
+    "score": 135.0,
     "is_new": false
   },
   {
@@ -169,11 +169,11 @@
     "value_usd": 750.0,
     "token": "USDG",
     "deadline": "2026-12-31T21:59:59.999Z",
-    "days_left": 2.9362070824537034,
-    "competition": 23,
+    "days_left": 2.051244930185185,
+    "competition": 27,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
-    "score": 116.13,
+    "score": 102.86,
     "is_new": false
   },
   {
@@ -186,11 +186,11 @@
     "value_usd": 1000.0,
     "token": "USDC",
     "deadline": "2027-01-19T16:59:59.000Z",
-    "days_left": 21.72786218662037,
-    "competition": 222,
+    "days_left": 20.842900034351853,
+    "competition": 227,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
-    "score": 34.78,
+    "score": 34.04,
     "is_new": false
   },
   {
@@ -203,8 +203,8 @@
     "value_usd": 1700.0,
     "token": "USD",
     "deadline": null,
-    "days_left": 21.0,
-    "competition": 4867,
+    "days_left": 20.0,
+    "competition": 5000,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Beginner Friendly",
@@ -224,8 +224,8 @@
     "value_usd": 1000.0,
     "token": "USDC",
     "deadline": "2027-01-04T15:59:59.000Z",
-    "days_left": 6.686195519953703,
-    "competition": 879,
+    "days_left": 5.801233367685185,
+    "competition": 950,
     "agent_access": "HUMAN_ONLY",
     "themes": [],
     "score": 15.0,
@@ -241,8 +241,8 @@
     "value_usd": 0.0,
     "token": "USD",
     "deadline": null,
-    "days_left": 18.0,
-    "competition": 1378,
+    "days_left": 17.0,
+    "competition": 1390,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Education",
@@ -262,8 +262,8 @@
     "value_usd": 0.0,
     "token": "USD",
     "deadline": null,
-    "days_left": 20.0,
-    "competition": 1273,
+    "days_left": 19.0,
+    "competition": 1334,
     "agent_access": "HUMAN_ONLY",
     "themes": [
       "Open Ended"

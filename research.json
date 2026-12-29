@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 23:31 UTC",
+  "generated_at": "2026-12-29 20:46 UTC",
   "reviewed": 14,
   "agent_allowed": 0,
   "recommendations": [
@@ -13,7 +13,7 @@
       "why": "verified sponsor, no visible competition yet",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 47.0,
+      "days_left": 46.1,
       "competition": 0,
       "deadline": "2027-02-13T23:59:59.000Z",
       "source": "superteam-earn",
@@ -21,7 +21,7 @@
     },
     {
       "rank": 2,
-      "fit": 144.44,
+      "fit": 143.38,
       "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
       "url": "https://earn.superteam.fun/listings/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
       "value_usd": 5000.0,
@@ -29,15 +29,15 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 13.9,
-      "competition": 127,
+      "days_left": 13.1,
+      "competition": 128,
       "deadline": "2027-01-11T21:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
       "rank": 3,
-      "fit": 81.29,
+      "fit": 72.0,
       "title": "AI in Action: Share Your Workflows, Strategies & Setups",
       "url": "https://earn.superteam.fun/listings/ai-in-action-share-your-workflows-strategies-and-setups",
       "value_usd": 750.0,
@@ -45,15 +45,15 @@
       "why": "verified sponsor, urgent",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 2.9,
-      "competition": 23,
+      "days_left": 2.1,
+      "competition": 27,
       "deadline": "2026-12-31T21:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
     },
     {
       "rank": 4,
-      "fit": 22.61,
+      "fit": 22.13,
       "title": "Build Station: Winter Challenge | Race Updates",
       "url": "https://earn.superteam.fun/listings/build-station-winter-challenge-race-updates",
       "value_usd": 1000.0,
@@ -61,8 +61,8 @@
       "why": "verified sponsor",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 21.7,
-      "competition": 222,
+      "days_left": 20.8,
+      "competition": 227,
       "deadline": "2027-01-19T16:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -77,8 +77,8 @@
       "why": "reasonable EV after competition/deadline adjustment",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 6.7,
-      "competition": 879,
+      "days_left": 5.8,
+      "competition": 950,
       "deadline": "2027-01-04T15:59:59.000Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -88,31 +88,31 @@
     {
       "title": "Nebius AI Builder Hackathon",
       "url": "https://nebiusaibuilderhackathon.devpost.com/",
-      "competition": 2963,
+      "competition": 3133,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
-      "competition": 2279,
+      "competition": 2345,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 9223,
+      "competition": 9547,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 6640,
+      "competition": 6974,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Zyrelyx Global AI Hackathon",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "competition": 1638,
+      "competition": 1732,
       "reason": "huge pool, but high visible competition"
     }
   ]
