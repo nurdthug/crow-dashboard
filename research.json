@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 20:13 UTC",
+  "generated_at": "2026-12-30 20:27 UTC",
   "reviewed": 14,
   "agent_allowed": 0,
   "recommendations": [
@@ -13,7 +13,7 @@
       "why": "verified sponsor, no visible competition yet",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
-      "days_left": 45.2,
+      "days_left": 45.1,
       "competition": 0,
       "deadline": "2027-02-13T23:59:59.000Z",
       "source": "superteam-earn",
@@ -72,31 +72,31 @@
     {
       "title": "Nebius AI Builder Hackathon",
       "url": "https://nebiusaibuilderhackathon.devpost.com/",
-      "competition": 3333,
+      "competition": 3334,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
-      "competition": 2403,
+      "competition": 2404,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 9877,
+      "competition": 9878,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 7127,
+      "competition": 7128,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Zyrelyx Global AI Hackathon",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "competition": 1828,
+      "competition": 1829,
       "reason": "huge pool, but high visible competition"
     }
   ]
