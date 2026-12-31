@@ -7,7 +7,7 @@
   "token": "USDG",
   "fit": 1000.0,
   "kind": "generic",
-  "days_left": 44.144893684525464
+  "days_left": 44.137259704375005
  },
  {
   "file": "drafts/02-nebius-ai-builder-hackathon.md",
@@ -37,7 +37,7 @@
   "token": "USDC",
   "fit": 135.41,
   "kind": "build",
-  "days_left": 11.06156035119213
+  "days_left": 11.053926371041667
  },
  {
   "file": "drafts/05-twilio-voice-ai-hackathon.md",

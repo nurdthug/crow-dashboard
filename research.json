@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 20:31 UTC",
+  "generated_at": "2026-12-31 20:42 UTC",
   "reviewed": 14,
   "agent_allowed": 0,
   "recommendations": [
@@ -61,7 +61,7 @@
       "why": "verified sponsor",
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "high",
-      "days_left": 18.9,
+      "days_left": 18.8,
       "competition": 250,
       "deadline": "2027-01-19T16:59:59.000Z",
       "source": "superteam-earn",
@@ -69,7 +69,7 @@
     },
     {
       "rank": 5,
-      "fit": 5.66,
+      "fit": 5.55,
       "title": "AI in Action: Share Your Workflows, Strategies & Setups",
       "url": "https://earn.superteam.fun/listings/ai-in-action-share-your-workflows-strategies-and-setups",
       "value_usd": 750.0,
@@ -78,7 +78,7 @@
       "next_step": "Open listing, capture rules/deadline/payout terms, and decide go/no-go.",
       "effort": "medium",
       "days_left": 0.1,
-      "competition": 45,
+      "competition": 46,
       "deadline": "2026-12-31T21:59:59.999Z",
       "source": "superteam-earn",
       "agent_access": "HUMAN_ONLY"
@@ -100,19 +100,19 @@
     {
       "title": "Twilio Voice AI Hackathon",
       "url": "https://twilio.devpost.com/",
-      "competition": 10117,
+      "competition": 10118,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
       "url": "https://cloud9.devpost.com/",
-      "competition": 7273,
+      "competition": 7274,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Open Agentic Web Challenge",
       "url": "https://cognizant-agenticweb.devpost.com/",
-      "competition": 11268,
+      "competition": 11269,
       "reason": "huge pool, but high visible competition"
     }
   ]

@@ -1,4 +1,4 @@
-# Crow Research Brief — 2026-12-31 20:31 UTC
+# Crow Research Brief — 2026-12-31 20:42 UTC
 
 This is the first triage pass after Scout. It favors realistic wins over giant headline prizes.
 
@@ -16,6 +16,6 @@ This is the first triage pass after Scout. It favors realistic wins over giant h
 
 - [Nebius AI Builder Hackathon](https://nebiusaibuilderhackathon.devpost.com/): huge pool, but competition is already 3,502.
 - [Build with AI - PICO Space Program](https://pico-space-program.devpost.com/): huge pool, but competition is already 2,447.
-- [Twilio Voice AI Hackathon](https://twilio.devpost.com/): huge pool, but competition is already 10,117.
-- [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com/): huge pool, but competition is already 7,273.
-- [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/): huge pool, but competition is already 11,268.
+- [Twilio Voice AI Hackathon](https://twilio.devpost.com/): huge pool, but competition is already 10,118.
+- [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com/): huge pool, but competition is already 7,274.
+- [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/): huge pool, but competition is already 11,269.
