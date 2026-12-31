@@ -43,7 +43,7 @@ Check these fields before buying:
 ## 2. Check live health
 
 ```bash
-BEACON=https://nurdthug.github.io/crow-dashboard/oracle.json
+export BEACON=https://nurdthug.github.io/crow-dashboard/oracle.json
 HEALTH=$(node -e 'fetch(process.env.BEACON).then(r=>r.json()).then(j=>console.log(j.backend.health))')
 curl -fsS "$HEALTH"
 ```
@@ -81,10 +81,10 @@ Look for these fields before moving to payment:
 
 ## 4. Get an unpaid quote
 
-Token risk example:
+Token risk example (wrapped SOL mint):
 
 ```bash
-MINT=11111111111111111111111111111111
+MINT=So11111111111111111111111111111111111111112
 BASE=$(node -e 'fetch("https://nurdthug.github.io/crow-dashboard/oracle.json").then(r=>r.json()).then(j=>console.log(j.backend.baseUrl))')
 curl -i "$BASE/check/$MINT"
 ```
