@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 20:51 UTC",
+  "generated_at": "2027-01-01 21:01 UTC",
   "reviewed": 14,
   "agent_allowed": 0,
   "recommendations": [
@@ -88,13 +88,13 @@
     {
       "title": "Nebius AI Builder Hackathon",
       "url": "https://nebiusaibuilderhackathon.devpost.com/",
-      "competition": 3701,
+      "competition": 3706,
       "reason": "huge pool, but high visible competition"
     },
     {
       "title": "Build with AI - PICO Space Program",
       "url": "https://pico-space-program.devpost.com/",
-      "competition": 2496,
+      "competition": 2498,
       "reason": "huge pool, but high visible competition"
     },
     {
@@ -112,7 +112,7 @@
     {
       "title": "Open Agentic Web Challenge",
       "url": "https://cognizant-agenticweb.devpost.com/",
-      "competition": 11509,
+      "competition": 11511,
       "reason": "huge pool, but high visible competition"
     }
   ]

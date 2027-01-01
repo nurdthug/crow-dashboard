@@ -2,7 +2,7 @@
 
 - Listing: https://twilio.devpost.com/
 - Value: $30,000 USD
-- Deadline: 24 days left (as of 2027-01-01 20:51 UTC)
+- Deadline: 24 days left (as of 2027-01-01 21:01 UTC)
 - Fit score: 105 — verified sponsor
 - First action: Read rules, judging criteria, and required deliverables; decide if a tiny MVP is possible.
 
